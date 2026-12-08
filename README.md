@@ -27,10 +27,11 @@ They replace and complement platform strings in **German (DE)** with Schweizer H
 
 ### Übersicht
 
-Aus den ursprünglichen Input-Sets wurden **1'951 gültige Keys** in **21 thematische Output-Files** (`admin_*.csv`) aufgeteilt.
+Aus den ursprünglichen Input-Sets wurden **1'951 gültige Keys** in **21 thematische Output-Files** (`admin_*.csv`) aufgeteilt. Neu hinzu kommt `admin_mailer.csv` für E-Mail-Texte.
 
 | Datei | Keys | Thema |
 |---|---|---|
+| `admin_mailer.csv` | 0 | E-Mails / Mailer |
 | `admin_proposals.csv` | 303 | Vorschläge |
 | `admin_initiatives.csv` | 222 | Impulse / Initiativen |
 | `admin_account_authentication.csv` | 209 | Konto, Anmeldung & Verifikation |
@@ -54,6 +55,9 @@ Aus den ursprünglichen Input-Sets wurden **1'951 gültige Keys** in **21 themat
 | `admin_accountability.csv` | 12 | Rechenschaft / Ergebnisse |
 
 ### Zuteilung nach Key-Präfix
+
+#### admin_mailer.csv
+E-Mail-Texte (`*_mailer.*`), soweit sie nicht in einem anderen Set bleiben sollen.
 
 #### admin_proposals.csv
 `decidim.proposals.*`, `activemodel.attributes.proposal.*`, Gamification-Badges für Vorschläge
