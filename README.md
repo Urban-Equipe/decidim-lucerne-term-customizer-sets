@@ -31,7 +31,7 @@ Aus den ursprünglichen Input-Sets wurden **1'951 gültige Keys** in **21 themat
 
 | Datei | Keys | Thema |
 |---|---|---|
-| `admin_mailer.csv` | 0 | E-Mails / Mailer |
+| `admin_mailer.csv` | 1 | E-Mails / Mailer |
 | `admin_proposals.csv` | 303 | Vorschläge |
 | `admin_initiatives.csv` | 222 | Impulse / Initiativen |
 | `admin_account_authentication.csv` | 209 | Konto, Anmeldung & Verifikation |
