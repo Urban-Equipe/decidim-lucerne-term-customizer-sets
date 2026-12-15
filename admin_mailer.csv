@@ -1,2 +1,7 @@
 id;locale;key;value
-;de;decidim.participants_account_mailer.inactivity_notification.body_html;"<p>Unsere Datensätze zeigen, dass Sie ein %{organization_name} Konto am <strong>%{date_account_creation}</strong> erstellt haben und seit dem <strong>%{date_last_connection}</strong> nicht mehr aktiv waren.</p> <p>Zum Schutz Ihrer Privatsphäre, werden wir dieses Konto in <strong>%{days} Tagen</strong> automatisch löschen.</p> <p>Wenn Sie Ihr Konto behalten möchten, dann können sie sich vor Ablauf der Frist %{login_url} und Ihr Konto bleibt erhalten.<p>"
+;de;decidim.participants_account_mailer.inactivity_notification.body_html;"<p>Unsere Datensätze zeigen, dass Sie am <strong>%{date_account_creation}</strong> ein Konto auf %{organization_name} erstellt haben und seit dem <strong>%{date_last_connection}</strong> nicht mehr aktiv waren.</p>
+<p>Zum Schutz Ihrer Privatsphäre werden wir dieses Konto in <strong>%{days} Tagen</strong> automatisch löschen.</p>
+<p>Wenn Sie Ihr Konto behalten möchten, können Sie sich vor Ablauf der Frist %{login_url}. Ihr Konto bleibt dann erhalten.</p>"
+;en;decidim.participants_account_mailer.inactivity_notification.body_html;"<p>Our records show that you created an account on %{organization_name} on <strong>%{date_account_creation}</strong> and have not been active since <strong>%{date_last_connection}</strong>.</p>
+<p>To protect your privacy, we will automatically delete this account in <strong>%{days} days</strong>.</p>
+<p>If you would like to keep your account, you can log in at %{login_url} before the deadline. Your account will then remain active.</p>"
