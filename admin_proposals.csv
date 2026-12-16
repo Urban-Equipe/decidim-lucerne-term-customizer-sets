@@ -81,7 +81,7 @@ id;locale;key;value
 87223;de;decidim.events.accountability.proposal_linked.email_outro;"Du hast diese Benachrichtigung erhalten, weil du ""%{proposal_title}"" folgst. Wenn du keine Benachrichtigungen mehr erhalten möchtest, kannst du das in deinen Profileinstellungen angeben."
 87224;de;decidim.events.accountability.proposal_linked.notification_title;"Der Vorschlag <a href=""%{proposal_path}"">%{proposal_title}</a> wurde in das Ergebnis <a href=""%{resource_path}"">%{resource_title}</a>umgewandelt."
 87428;de;decidim.events.proposals.admin.proposal_note_created.email_intro;"Jemand hat eine Notiz zum Vorschlag ""%{resource_title}"" hinterlassen. Schau dir diese im <a href=""%{admin_proposal_info_url}"">Admin-Panel</a> an"
-87429;de;decidim.events.proposals.admin.proposal_note_created.email_outro;Du hast diese Benachrichtigung erhalten, weil du als Admin diesen Vorschlag bewerten kanst.
+87429;de;decidim.events.proposals.admin.proposal_note_created.email_outro;Du hast diese Benachrichtigung erhalten, weil du als Admin diesen Vorschlag bewerten kannst.
 87430;de;decidim.events.proposals.admin.proposal_note_created.notification_title;"Jemand hat eine Notiz für Vorschlag <a href=""%{resource_path}"">%{resource_title}</a>erstellt. Du kannst diese über <a href=""%{admin_proposal_info_path}"">den Admin-Panel</a> anzeigen"
 87431;de;decidim.events.proposals.collaborative_draft_access_accepted.email_intro;"%{requester_name} wurde als Mitwirkende*r beim kollaborativen Entwurf <a href=""%{resource_path}"">%{resource_title}</a> akzeptiert."
 87432;de;decidim.events.proposals.collaborative_draft_access_accepted.email_outro;"Du hast diese Mitteilung erhalten, weil du zum Bearbeiten von <a href=""%{resource_path}"">%{resource_title}</a> berechtigt bist."
@@ -112,17 +112,17 @@ id;locale;key;value
 87457;de;decidim.events.proposals.proposal_mentioned.email_subject;"Dein Vorschlag ""%{mentioned_proposal_title}"" wurde erwähnt"
 87458;de;decidim.events.proposals.proposal_mentioned.notification_title;"Dein Vorschlag „%{mentioned_proposal_title}“ wurde hier in den Kommentaren erwähnt: <a href=""%{resource_path}"">in diesem Raum</a>."
 87459;de;decidim.events.proposals.proposal_published.email_intro;"%{author_name} %{author_nickname}, dem du folgst, hat einen neuen Vorschlag mit dem Namen ""%{resource_title}"" veröffentlicht. Sieh es dir an und rede mit:"
-87460;de;decidim.events.proposals.proposal_published.email_outro;Du hast diese Benachrichtigung erhalten, weil du %{author_nickname} bist. Wenn du keine Benachrichtigungen mehr erhalten möchtest, kannst du das in deinen Profileinstellungen angeben.
+87460;de;decidim.events.proposals.proposal_published.email_outro;Du hast diese Benachrichtigung erhalten, weil du %{author_nickname} folgst. Wenn du keine Benachrichtigungen mehr erhalten möchtest, kannst du das in deinen Profileinstellungen angeben.
 87461;de;decidim.events.proposals.proposal_published.notification_title;"Der <a href=""%{resource_path}"">%{resource_title}</a> Vorschlag wurde von <a href=""%{author_path}"">%{author_name} %{author_nickname}</a>veröffentlicht."
 59420;de;decidim.events.proposals.proposal_published_for_admin.email_intro;"Die Meldung <a href=""%{resource_path}"">%{resource_title}</a> wurde von %{author} zu %{participatory_space_title} hinzugefügt."
-;de;decidim.events.proposals.proposal_published_for_admin.email_outro;"Du hast diese Benachrichtigung erhalten, weil du Administrator/in von ""%{participatory_space_title} "" sind."
+;de;decidim.events.proposals.proposal_published_for_admin.email_outro;"Du hast diese Benachrichtigung erhalten, weil du Administrator/in von ""%{participatory_space_title}"" bist."
 60301;de;decidim.events.proposals.proposal_published_for_admin.notification_title;"Die Meldung <a href=""%{resource_path}"">%{resource_title}</a> wurde von %{author} zu %{participatory_space_title} hinzugefügt."
 60302;de;decidim.events.proposals.proposal_published_for_admin.notification_title_official;"Die offizielle Meldung <a href=""%{resource_path}"">%{resource_title}</a> wurde in %{participatory_space_title} hinzugefügt."
 87462;de;decidim.events.proposals.proposal_published_for_space.email_intro;"Der Vorschlag ""%{resource_title}"" wurde zu ""%{participatory_space_title}"" hinzugefügt, welchem du folgst."
 87463;de;decidim.events.proposals.proposal_published_for_space.email_outro;"Du hast diese Benachrichtigung erhalten, weil du ""%{participatory_space_title}"" folgst. Wenn du keine Benachrichtigungen mehr erhalten möchtest, kannst du das in deinen Profileinstellungen angeben."
 86776;de;decidim.events.proposals.proposal_published_for_space.notification_title;Dein Vorschlag wurde veröffentlicht
 ;de;decidim.events.proposals.proposal_state_changed.affected_user.email_intro;"Der Status des Vorschlags ""%{resource_title}"" wurde zu ""%{state}"" geändert. Du kannst die Antwort auf dieser Seite lesen:"
-;de;decidim.events.proposals.proposal_state_changed.affected_user.email_outro;"Du hast diese Benachrichtigung erhalten, weil du ein Autor von ""%{resource_title}"" sind."
+;de;decidim.events.proposals.proposal_state_changed.affected_user.email_outro;"Du hast diese Benachrichtigung erhalten, weil du ein Autor von ""%{resource_title}"" bist."
 ;de;decidim.events.proposals.proposal_state_changed.affected_user.email_subject;Der Status deines Vorschlags hat sich geändert (%{state})
 ;de;decidim.events.proposals.proposal_state_changed.affected_user.notification_title;"Der Status deines Vorschlags <a href=""%{resource_path}"">%{resource_title}</a> hat sich zu ""%{state}"" geändert."
 ;de;decidim.events.proposals.proposal_state_changed.follower.email_intro;"Der Status deines Vorschlags ""%{resource_title}"" wurde zu ""%{state}"" geändert. Du kannst die Antwort auf dieser Seite lesen:"
@@ -176,7 +176,7 @@ id;locale;key;value
 <li><b>scope/id:</b> ID für das Thema</li>
 <li><b>category/id:</b> ID für die Kategorie</li>
 </ul>"
-87950;de;decidim.proposals.admin.participatory_texts.bulk-actions.are_you_sure;Bist du sicher, den gesamten Entwurf des partizipativen Textes zu verwerfen?
+87950;de;decidim.proposals.admin.participatory_texts.bulk-actions.are_you_sure;Bist du sicher, dass du den gesamten Entwurf des partizipativen Textes verwerfen möchtest?
 87951;de;decidim.proposals.admin.participatory_texts.import.invalid_file;Die Datei enthält Fehler. Bearbeite den Inhalt der Datei und lade sie erneut hoch.
 87952;de;decidim.proposals.admin.participatory_texts.import.success;Herzlichen Glückwunsch, die folgenden Abschnitte wurden aus dem importierten Dokument analysiert, sie wurden in Vorschläge konvertiert. Jetzt kannst du alles überprüfen und anpassen, bevor du es veröffentlichst.
 87953;de;decidim.proposals.admin.participatory_texts.index.info_1;Die folgenden Abschnitte wurden aus dem importierten Dokument analysiert, sie wurden in Vorschläge konvertiert. Jetzt kannst du alles überprüfen und anpassen, bevor du es veröffentlichst.
@@ -204,7 +204,7 @@ id;locale;key;value
 87974;de;decidim.proposals.admin.proposals.show.endorsements_count;Anzahl Befürworter/innen
 87975;de;decidim.proposals.admin.proposals.show.endorsers;Befürworter/innen
 87976;de;decidim.proposals.admin.proposals.show.link;Verknüpfung
-87977;de;decidim.proposals.admin.proposals.show.remove_assignment_confirmation;Bist du sicher, diesen Schätzer von diesem Vorschlag entfernen zu wollen?
+87977;de;decidim.proposals.admin.proposals.show.remove_assignment_confirmation;Bist du sicher, dass du diesen Schätzer von diesem Vorschlag entfernen möchtest?
 87978;de;decidim.proposals.admin.proposals.show.valuators;Schätzer
 87979;de;decidim.proposals.admin.proposals.show.votes_count;Anzahl der Stimmen
 87980;de;decidim.proposals.admin.proposals.update_category.select_a_category;Bitte wähle eine Kategorie
@@ -283,7 +283,7 @@ id;locale;key;value
 88051;de;decidim.proposals.proposals.placeholder.address;Hirschengraben 17, 6003 Luzern
 88052;de;decidim.proposals.proposals.preview.announcement_body;Dein Vorschlag wurde als Entwurf gespeichert. Er muss veröffentlicht werden, damit er auf der Seite erscheint.
 88053;de;decidim.proposals.proposals.preview.announcement_title;Dein Vorschlag wurde noch nicht veröffentlicht
-;de;decidim.proposals.proposals.preview.proposal_edit_before_minutes;Du kannst diesen Vorschlag in den ersten %{count} Minute nach seiner Veröffentlichung bearbeiten. Nach Ablauf dieses Zeitfensters können du diesen nicht mehr bearbeiten.
+;de;decidim.proposals.proposals.preview.proposal_edit_before_minutes;Du kannst diesen Vorschlag in den ersten %{count} Minuten nach seiner Veröffentlichung bearbeiten. Nach Ablauf dieses Zeitfensters kannst du ihn nicht mehr bearbeiten.
 88054;de;decidim.proposals.proposals.proposal.view_proposal;Vorschlag anzeigen
 88055;de;decidim.proposals.proposals.proposals.empty;Es gibt noch keinen Vorschlag
 88056;de;decidim.proposals.proposals.proposals.empty_filters;Es gibt keine Vorschläge mit diesem Kriterium
@@ -298,7 +298,7 @@ id;locale;key;value
 88065;de;decidim.proposals.proposals.vote_button.votes_blocked;Stimmensammlung deaktivieren
 88066;de;decidim.proposals.proposals.voting_rules.minimum_votes_per_user.description;Du musst mindestens %{votes} Stimmen auf verschiedene Vorschläge verteilen.
 88067;de;decidim.proposals.proposals.voting_rules.minimum_votes_per_user.given_enough_votes;Du hast genug Vorschläge ausgewählt.
-;de;decidim.proposals.proposals.voting_rules.minimum_votes_per_user.votes_remaining;Wählen du %{remaining_votes} weitere Vorschläge, damit deine Auswahl Stimmen gewertet werden kann.
+;de;decidim.proposals.proposals.voting_rules.minimum_votes_per_user.votes_remaining;Wähle %{remaining_votes} weitere Vorschläge, damit deine Auswahl Stimmen gewertet werden kann.
 88068;de;decidim.proposals.proposals.voting_rules.proposal_limit.description;Du kannst bis zu %{limit} Vorschläge erstellen.
 88069;de;decidim.proposals.proposals.voting_rules.threshold_per_proposal.description;Um validiert zu werden, müssen die Vorschläge %{limit} Stimmen erreichen
 88070;de;decidim.proposals.proposals.voting_rules.title;Die Stimmabgabe unterliegt folgenden Regeln:
@@ -308,7 +308,7 @@ id;locale;key;value
 88074;de;decidim.proposals.proposals.wizard_steps.step_2;Veröffentlichen
 88075;de;decidim.proposals.proposals.wizard_steps.title;Schritten zur Erstellung von Vorschlägen
 88076;de;decidim.proposals.proposals_picker.no_proposals;Kein Vorschlag entspricht deinen Suchkriterien oder es ist keine Vorschlag geplant.
-;de;decidim.reporting_proposals.proposals.compare.geocoding.description;Dies sind Vorschläge, die in einem Radius von %{meters} zu dem von dir erstellten sind. Allenfalls hat eine andere Person die die gleiche Situation gemeldet. In diesem Fall können du die bestehende Meldung Unterstützen, anstatt eine neue zu erstellen.
+;de;decidim.reporting_proposals.proposals.compare.geocoding.description;Dies sind Vorschläge, die in einem Radius von %{meters} zu dem von dir erstellten liegen. Allenfalls hat eine andere Person die gleiche Situation gemeldet. In diesem Fall kannst du die bestehende Meldung unterstützen, anstatt eine neue zu erstellen.
 88077;de;decidim.resource_links.included_proposals.result_proposal;Dieses Ergebnis basiert auf folgenden Vorschlägen
 88078;de;decidim.resource_links.proposals_from_meeting.meeting_proposal;Erarbeitete Vorschläge:
 88097;de;decidim.sortitions.admin.sortitions.form.select_proposal_component;Wähle die Vorschläge aus

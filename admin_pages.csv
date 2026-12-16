@@ -9,7 +9,7 @@ id;locale;key;value
 87929;de;decidim.pages.home.sub_hero.register_title;Registriere dich, um ein Konto auf der Plattform zu erstellen
 83213;de;decidim.pages.index.subheading;Für weitere Fragen wende dich an info (at) dialogluzern.ch
 ;de;decidim.pages.terms_of_service.accept.success;Super! Du hast die Nutzungsbedingungen akzeptiert.
-;de;decidim.pages.terms_of_service.refuse.modal_body;"Wenn du die Nutzungsbedingungen nicht akzeptieren, können du die Plattform nicht mehr nutzen. Du kannst <a href=""%{download_your_data_path}"">deine persönlichen Daten herunterladen</a> und / oder <a href=""%{delete_path}""> ihr Konto löschen</a>."
+;de;decidim.pages.terms_of_service.refuse.modal_body;"Wenn du die Nutzungsbedingungen nicht akzeptierst, kannst du die Plattform nicht mehr nutzen. Du kannst <a href=""%{download_your_data_path}"">deine persönlichen Daten herunterladen</a> und/oder <a href=""%{delete_path}"">dein Konto löschen</a>."
 88273;de;layouts.decidim.data_consent.dialog.description;Diese Seite verwendet Cookies. Durch die weitere Verwendung dieser Seite stimmst Du der Verwendung von Cookies zu.
 88274;de;layouts.decidim.data_consent.dialog.title;Information
 ;de;layouts.decidim.data_consent.modal.description;Wir verwenden Cookies, um die grundlegenden Funktionalitäten der Website zu gewährleisten und dein Online-Erlebnis zu verbessern. Du kannst jederzeit die Verwendung der Cookies konfigurieren und akzeptieren oder deine Zustimmungsoptionen ändern.

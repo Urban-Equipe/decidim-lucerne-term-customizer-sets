@@ -10,9 +10,9 @@ id;locale;key;value
 86639;de;activemodel.attributes.question.question_type;Fragetyp
 86642;de;activemodel.attributes.result.decidim_scope_id;Thema
 86643;de;activemodel.attributes.scope.parent_id;Übergeordnetes Element
-86644;de;activemodel.attributes.sortition.decidim_category_id;Kategorien der Vorschläge, in denen die die Auslosung anwenden möchtest
+86644;de;activemodel.attributes.sortition.decidim_category_id;Kategorien der Vorschläge, in denen du die Auslosung anwenden möchtest
 86645;de;activemodel.attributes.sortition.target_items;Anzahl der auszuwählenden Vorschläge (gibt die Anzahl der Vorschläge an, die du auswählen kannst, indem du mehrere der Vorschläge auswählst, die du zuvor ausgewählt hast)
-;de;activemodel.attributes.suggestion.body;Fügen du deinen Kommentar hinzu
+;de;activemodel.attributes.suggestion.body;Füge deinen Kommentar hinzu
 ;de;activemodel.errors.models.answer.attributes.choices.too_many;Du kannst maximal %{count} auswählen.
 86651;de;activemodel.errors.new_import.attributes.file.invalid_file;Ungültige Datei, bitte überprüfe, ob die Datei korrekt formatiert ist.
 86767;de;decidim.amendments.amendable.promote_confirm_text;Möchtest du diese Erweiterung wirklich fördern?
@@ -51,7 +51,7 @@ id;locale;key;value
 ;de;decidim.design.foundations.layout.section_p_code_html;Du findest die Grundlayouts in %{link_section_code}
 ;de;decidim.design.helpers.plain_text_description;Du kannst als erstes Argument sowohl einen Klartext als auch ein Hash-Objekt angeben
 ;de;decidim.design.helpers.variations_cards_description;Jede Karte sieht je nach Eigenschaften der angezeigten Ressource unterschiedlich aus. Du kannst dieses Verhalten in der jeweiligen Zelle überschreiben.
-;de;decidim.download_your_data.show.download_data_description_html;"Eine Datei, die alle mit deinem Konto verknüpften Informationen enthält, wird an <strong>%{user_email}</strong> gesendet. Diese E-Mail enthält eine .zip-Datei und ein Passwort, um sie zu öffnen.<br/><br/>Um die Datei zu entpacken, benötigen du <a href=""https://www.7-zip.org/"">7-Zip</a> (für Windows) oder <a href=""https://www.keka.io/"">Keka</a> (für MacOS). Wenn du Linux verwenden, wird es meistens standardmäßig installiert. Wenn nicht, können du <a href=""https://gitlab.gnome.org/GNOME/file-roller"">File Roller</a> oder <a href=""https://peazip.github.io"">PeaZip</a> verwenden."
+;de;decidim.download_your_data.show.download_data_description_html;"Eine Datei, die alle mit deinem Konto verknüpften Informationen enthält, wird an <strong>%{user_email}</strong> gesendet. Diese E-Mail enthält eine .zip-Datei und ein Passwort, um sie zu öffnen.<br/><br/>Um die Datei zu entpacken, benötigst du <a href=""https://www.7-zip.org/"">7-Zip</a> (für Windows) oder <a href=""https://www.keka.io/"">Keka</a> (für MacOS). Wenn du Linux verwendest, ist es meistens standardmässig installiert. Wenn nicht, kannst du <a href=""https://gitlab.gnome.org/GNOME/file-roller"">File Roller</a> oder <a href=""https://peazip.github.io"">PeaZip</a> verwenden."
 86775;de;decidim.editor_images.drag_and_drop_help;Bilder können via drag & drop eingefügt werden. Alternativ via Button im Texteditor.
 87221;de;decidim.errors.internal_server_error.try_later;Bitte Versuche es später nochmal.
 ;de;decidim.export_mailer.download_your_data_export.click_button;"Klicke auf den Link, um deine Daten herunterzuladen.<br/>Die Datei steht bis zum %{date} zur Verfügung.<br/>Du benötigst <a href=""https://www.7-zip.org/"">7-Zip</a> (für Windows), <a href=""https://www.keka.io/en/"">Keka</a> (für MacOS) oder <a href=""https://peazip.github.io"">PeaZip</a> (für Linux) um die Datei zu öffnen. Passwort: %{password}"
@@ -80,7 +80,7 @@ id;locale;key;value
 87599;de;decidim.groups.form.nickname_help;Benutzername deiner Organisation, deiner Vereinigung, deines Kollektivs, deiner Gruppe usw. Verwende keine Leerzeichen oder Akzente.
 87600;de;decidim.groups.form.phone_help;Verwende keine Bindestriche oder Leerzeichen
 87601;de;decidim.groups.join.success;Join-Anforderung wurde erfolgreich erstellt. Ein Administrator überprüft Deine Anfrage, bevor er dich für die Gruppe akzeptiert.
-;de;decidim.groups.leave.last_admin;Du kannst sich nicht von dieser Gruppe entfernen, da du der einzige Admin sind. Machen du ein anderes Mitglied zum Admin, um die Gruppe verlassen zu können.
+;de;decidim.groups.leave.last_admin;Du kannst dich nicht von dieser Gruppe entfernen, da du der einzige Admin bist. Mache ein anderes Mitglied zum Admin, um die Gruppe verlassen zu können.
 87602;de;decidim.groups.members.accept_or_reject_join_requests;Die folgenden Benutzer/innen haben sich angemeldet, um dieser Gruppe beizutreten. Akzeptieren ihre Anfragen oder lehne sie ab:
 87603;de;decidim.groups.roles.member;Vorstands-Mitglied
 87604;de;decidim.help.main_topic.default_page.content;<p>In %{organization} kannst du durch die Links im oberen Menü an verschiedenen Themen teilnehmen, Vorschläge erfassen, mitdiskutieren, abstimmen.</p>
@@ -96,21 +96,21 @@ id;locale;key;value
 87767;de;decidim.log.value_types.scope_type_presenter.not_found;Dieses Thema wurde nicht in der Datenbank gefunden (ID: %{id})
 87878;de;decidim.messaging.conversation_mailer.comanagers_new_conversation.admin_in_group;Du hast diese Benachrichtigung erhalten, weil du ein Administrator von %{group} bist.
 87879;de;decidim.messaging.conversation_mailer.comanagers_new_conversation.intro;%{manager} hat eine Unterhaltung im Namen von %{group} begonnen. Klicke hier, um diese anzuzeigen:
-87880;de;decidim.messaging.conversation_mailer.comanagers_new_conversation.outro;Viel Spass mit Decidim!
+87880;de;decidim.messaging.conversation_mailer.comanagers_new_conversation.outro;Viel Spass auf der Plattform!
 87881;de;decidim.messaging.conversation_mailer.comanagers_new_message.admin_in_group;Du hast diese Benachrichtigung erhalten, weil du ein Administrator von %{group} bist.
 87882;de;decidim.messaging.conversation_mailer.comanagers_new_message.intro;%{manager} hat Nachrichten in einer Unterhaltung im Namen von %{group} gesendet. Klicke hier, um diese anzuzeigen:
-87883;de;decidim.messaging.conversation_mailer.comanagers_new_message.outro;Viel Spass mit Decidim!
-87884;de;decidim.messaging.conversation_mailer.new_conversation.intro;%{sender} hat eine neue Unterhaltung mit Ihnen begonnen. Klicke hier, um es zu sehen:
-87885;de;decidim.messaging.conversation_mailer.new_conversation.outro;Viel Spass mit Decidim!
+87883;de;decidim.messaging.conversation_mailer.comanagers_new_message.outro;Viel Spass auf der Plattform!
+87884;de;decidim.messaging.conversation_mailer.new_conversation.intro;%{sender} hat eine neue Unterhaltung mit dir begonnen. Klicke hier, um sie zu sehen:
+87885;de;decidim.messaging.conversation_mailer.new_conversation.outro;Viel Spass auf der Plattform!
 ;de;decidim.messaging.conversation_mailer.new_conversation.subject;%{sender} hat ein Gespräch mit dir begonnen
 87886;de;decidim.messaging.conversation_mailer.new_group_conversation.admin_in_group;Du hast diese Benachrichtigung erhalten, weil du ein Administrator von %{group} bist.
 87887;de;decidim.messaging.conversation_mailer.new_group_conversation.intro;%{sender} hat eine neue Unterhaltung mit der Gruppe %{group} begonnen. Klicke hier, um diese anzuzeigen:
-87888;de;decidim.messaging.conversation_mailer.new_group_conversation.outro;Viel Spass mit Decidim!
+87888;de;decidim.messaging.conversation_mailer.new_group_conversation.outro;Viel Spass auf der Plattform!
 87889;de;decidim.messaging.conversation_mailer.new_group_message.admin_in_group;Du hast diese Benachrichtigung erhalten, weil du ein Administrator von %{group} bist.
 87890;de;decidim.messaging.conversation_mailer.new_group_message.intro;%{sender} hat neue Nachrichten in einer Unterhaltung mit der Gruppe %{group} gesendet. Klicke hier, um diese anzuzeigen:
-87891;de;decidim.messaging.conversation_mailer.new_group_message.outro;Viel Spass mit Decidim!
+87891;de;decidim.messaging.conversation_mailer.new_group_message.outro;Viel Spass auf der Plattform!
 87892;de;decidim.messaging.conversation_mailer.new_message.intro;%{sender} hat neue Nachrichten in deiner Konversation gepostet. Klicke hier, um sie zu sehen:
-87893;de;decidim.messaging.conversation_mailer.new_message.outro;Viel Spass mit Decidim!
+87893;de;decidim.messaging.conversation_mailer.new_message.outro;Viel Spass auf der Plattform!
 87894;de;decidim.messaging.conversation_mailer.new_message.subject;Du hast neue Nachrichten von %{sender}
 87895;de;decidim.messaging.conversations.add_conversation_users.add_max_users;Füge der Unterhaltung Benutzer/innen hinzu: max. 9 Benutzer
 87896;de;decidim.messaging.conversations.create.error;Die Unterhaltung wurde nicht gestartet. Versuche es später noch einmal
@@ -156,14 +156,14 @@ id;locale;key;value
   Organisation erfolgreich erstellt.
 </p>
 <ol>
-  <li>Eventuell müssen du deinen Anwendungscode aktualisieren um Anfragen an %{host} zu erlauben. Fügen du folgendes zu deiner Umgebungskonfiguration (z.B. <code>config/environment/production.rb</code>) oder <code>config/application.rb</code> hinzu:
+  <li>Eventuell musst du deinen Anwendungscode aktualisieren, um Anfragen an %{host} zu erlauben. Füge Folgendes zu deiner Umgebungskonfiguration (z. B. <code>config/environment/production.rb</code>) oder <code>config/application.rb</code> hinzu:
     <p> config.hosts << ""%{host}"" </p>
   </li>
   <li>
-    Danach können du auf die Plattform über <a href=""http://%{host}"">http://%{host}</a> zugreifen
+    Danach kannst du auf die Plattform über <a href=""http://%{host}"">http://%{host}</a> zugreifen
   </li>
   <li>
-    Wir haben eine E-Mail an <b>%{email}</b> gesendet, die Du bestätigst müssen.
+    Wir haben eine E-Mail an <b>%{email}</b> gesendet, die du bestätigen musst.
   </li>
 </ol>"
 88103;de;decidim.system.organizations.edit.secondary_hosts_hint;Gib jeden Host auf einer separaten Zeile an
@@ -177,14 +177,14 @@ id;locale;key;value
 88109;de;decidim.user_conversations.create.existing_error;Die Nachricht konnte nicht erstellt werden. Die Unterhaltung besteht bereits, versuche es noch einmal.
 88110;de;decidim.user_conversations.reply.placeholder;Deine Antwort...
 88111;de;decidim.user_conversations.update.error;Nachricht wurde nicht gesendet. Versuche es später noch einmal
-;de;decidim.user_interests.show.select_your_interests;"Wählen du die Themen aus, an denen du interessiert sind, um dazu Benachrichtigungen auf der Registerkarte ""Zeitleiste"" deines Profils zu erhalten."
+;de;decidim.user_interests.show.select_your_interests;"Wähle die Themen aus, an denen du interessiert bist, um dazu Benachrichtigungen auf der Registerkarte ""Zeitleiste"" deines Profils zu erhalten."
 88112;de;decidim.user_interests.update.error;Beim Aktualisieren deiner Interessen ist ein Fehler aufgetreten.
 88113;de;decidim.user_interests.update.success;Deine Interessen wurden erfolgreich aktualisiert.
-88114;de;decidim.user_report_mailer.notify.body_1;Benutzer/in%{user} wurde von %{token} gemeldet
+88114;de;decidim.user_report_mailer.notify.body_1;Benutzer/in %{user} wurde von %{token} gemeldet
 88115;de;decidim.user_report_mailer.notify.subject;Ein/e neue/r Benutzer/in wurde in %{organization_name} gemeldet
-;de;decidim.user_update_mailer.notify.body_1;Wir senden dir diese Nachricht, um du über eine Aktualisierung deines Kontos zu informieren.
-;de;decidim.user_update_mailer.notify.body_2;Falls du selbst keine solche Aktualisierung durchgeführt haben, melden du sich bitte bei deinem Konto an, um dein Passwort zu ändern. Falls du sich nicht einloggen können, wenden du sich bitte an den Plattform-Support.
-;de;decidim.user_update_mailer.subject;dein Konto wurde aktualisiert
+;de;decidim.user_update_mailer.notify.body_1;Wir senden dir diese Nachricht, um dich über eine Aktualisierung deines Kontos zu informieren.
+;de;decidim.user_update_mailer.notify.body_2;Falls du selbst keine solche Aktualisierung durchgeführt hast, melde dich bitte bei deinem Konto an, um dein Passwort zu ändern. Falls du dich nicht einloggen kannst, wende dich bitte an den Plattform-Support.
+;de;decidim.user_update_mailer.subject;Dein Konto wurde aktualisiert
 88190;de;decidim.wizard_step_form.wizard_header.see_steps;Siehe Projekt-Phasen
 88191;de;decidim.wizard_step_form.wizard_header.step_of;Phase %{current_step} von %{total_steps}
 88244;de;doorkeeper.scopes.public;Deine öffentlichen Informationen.

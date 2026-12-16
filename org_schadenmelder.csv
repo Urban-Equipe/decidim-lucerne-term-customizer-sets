@@ -104,7 +104,7 @@ id;locale;key;value
 91009;de;decidim.proposals.update_draft.success;Der Entwurf wurde erfolgreich aktualisiert.
 91010;de;decidim.proposals.update_draft.error;Beim Speichern des Entwurfs ist ein Fehler aufgetreten.
 91011;de;decidim.proposals.update.success;Schadensmeldung wurde erfolgreich aktualisiert.
-91012;de;decidim.proposals.update.error;Beim Speichern der Schadensmeldungs ist ein Fehler aufgetreten.
+91012;de;decidim.proposals.update.error;Beim Speichern der Schadensmeldung ist ein Fehler aufgetreten.
 91013;de;decidim.proposals.publish_answers.success;Antwort wurden erfolgreich veröffentlicht.
 91014;de;decidim.proposals.publish.success;Vielen Dank für Ihre Meldung!
 91015;de;decidim.proposals.publish.error;Beim Absenden der Schadensmeldung ist ein Fehler aufgetreten.
@@ -163,7 +163,7 @@ id;locale;key;value
 91068;de;decidim.proposals.proposals.compare.title;Ähnliche Schäden
 91069;de;decidim.proposals.proposals.compare.no_similars_found;Nur noch ein Schritt: Überprüfe deine Meldung und sende sie dann ab.
 91070;de;decidim.proposals.proposals.compare.continue;Weiter
-91071;de;decidim.proposals.proposal_votes.create.error;Es gab Fehler bei der Abstimmung der Schadensmeldungs.
+91071;de;decidim.proposals.proposal_votes.create.error;Es gab Fehler bei der Abstimmung der Schadensmeldung.
 91072;de;decidim.proposals.new.limit_reached;Sie können keine neuen Schadensmeldungen erfassen, da Sie das Maximum erreicht haben.
 91073;de;decidim.proposals.models.proposal.fields.valuators;Expert/innen
 91074;de;decidim.proposals.models.proposal.fields.valuator;Expert/innen
@@ -176,16 +176,16 @@ id;locale;key;value
 91081;de;decidim.proposals.destroy_draft.success;Der Entwurf wurde erfolgreich gelöscht.
 91082;de;decidim.proposals.destroy_draft.error;Es gab Fehler beim Löschen des Entwurfs.
 91083;de;decidim.proposals.create.success;Die Schadensmeldung wurde erfolgreich erstellt. Gespeichert als Entwurf.
-91084;de;decidim.proposals.create.error;Beim Speichern der Schadensmeldungs ist ein Fehler aufgetreten.
+91084;de;decidim.proposals.create.error;Beim Speichern der Schadensmeldung ist ein Fehler aufgetreten.
 91085;de;decidim.proposals.collaborative_drafts.show.version_history;Änderungsverlauf für diese Schadensmeldung
 91086;de;decidim.proposals.collaborative_drafts.show.published_proposal;Veröffentlichte Schadensmeldung
-91087;de;decidim.proposals.collaborative_drafts.show.info-message;Dies ist ein <strong>kollaborativen Entwurf</strong> für einen Schaden. Dies bedeutet, dass Sie ihren Autoren helfen können, den Schaden zu gestalten, indem Sie den unten stehenden Kommentarabschnitt verwenden, oder ihn direkt verbessern, indem Sie den Zugriff anfordern, um ihn zu bearbeiten. Sobald die Autoren Ihnen Zugriff gewähren, können Sie Änderungen an diesem Entwurf vornehmen.
+91087;de;decidim.proposals.collaborative_drafts.show.info-message;Dies ist ein <strong>kollaborativer Entwurf</strong> für einen Schaden. Das bedeutet, dass Sie den Autorinnen und Autoren helfen können, den Schaden zu gestalten, indem Sie den unten stehenden Kommentarabschnitt verwenden, oder ihn direkt verbessern, indem Sie den Zugriff anfordern, um ihn zu bearbeiten. Sobald die Autorinnen und Autoren Ihnen Zugriff gewähren, können Sie Änderungen an diesem Entwurf vornehmen.
 91088;de;decidim.proposals.collaborative_drafts.show.final_proposal_help_text;Dieser Entwurf ist fertig. Sie können den endgültigen fertige Schadensmeldung sehen
 91089;de;decidim.proposals.collaborative_drafts.show.final_proposal;Endgültiger Schadensmeldung
 91090;de;decidim.proposals.collaborative_drafts.new.send;Weiter
 91091;de;decidim.proposals.collaborative_drafts.collaborative_draft.publish.success;Collaborative Draft erfolgreich als Schadensmeldung veröffentlicht.
 91092;de;decidim.proposals.collaborative_drafts.collaborative_draft.publish.irreversible_action_modal.ok;Meldung absenden
-91093;de;decidim.proposals.collaborative_drafts.collaborative_draft.publish.irreversible_action_modal.body;Nachdem der Entwurf als Schadensmeldung veröffentlicht wurde, kann der Entwurf nicht mehr bearbeitet werden. Die Schadensmeldungsmeldung akzeptiert keine neuen Autoren oder Beiträge.
+91093;de;decidim.proposals.collaborative_drafts.collaborative_draft.publish.irreversible_action_modal.body;Nachdem der Entwurf als Schadensmeldung veröffentlicht wurde, kann der Entwurf nicht mehr bearbeitet werden. Die Schadensmeldung akzeptiert keine neuen Autoren oder Beiträge.
 91094;de;decidim.proposals.application_helper.filter_state_values.rejected;Extern weitergeleitet / nicht zuweisbar
 91095;de;decidim.proposals.application_helper.filter_state_values.not_answered;Neu
 91096;de;decidim.proposals.application_helper.filter_state_values.evaluating;In Bearbeitung
@@ -220,7 +220,7 @@ id;locale;key;value
 91125;de;decidim.proposals.admin.proposals.update_category.select_a_proposal;Bitte wählen Sie eine Schadensmeldung
 91126;de;decidim.proposals.admin.proposals.update_category.invalid;Diese Schadensmeldungen gehörten bereits zur Kategorie %{subject_name}: %{proposals}.
 91127;de;decidim.proposals.admin.proposals.show.valuators;Expert/innen
-91128;de;decidim.proposals.admin.proposals.show.remove_assignment_confirmation;Bist du sicher, dass du die Zuweisung des Experten von dieser Meldung zurückzuziehen möchtest?
+91128;de;decidim.proposals.admin.proposals.show.remove_assignment_confirmation;Bist du sicher, dass du die Zuweisung des Experten von dieser Meldung zurückziehen möchtest?
 91129;de;decidim.proposals.admin.proposals.show.related_meetings;Dazugehörige Veranstaltungen (kommt hier nicht zur Anwendung)
 91130;de;decidim.proposals.admin.proposals.show.comments_positive_count;positiv
 91131;de;decidim.proposals.admin.proposals.show.comments_neutral_count;neutral
@@ -236,7 +236,7 @@ id;locale;key;value
 91141;de;decidim.proposals.admin.proposals.form.created_in_meeting;Diese Schadensmeldung stammt von einer Besprechung
 91142;de;decidim.proposals.admin.proposals.edit.title;Schadensmeldung aktualisieren
 91143;de;decidim.proposals.admin.proposals.create.success;Schadensmeldung erfolgreich erstellt
-91144;de;decidim.proposals.admin.proposals.create.invalid;Beim Erfassen dieser Schadensmeldungs ist ein Fehler aufgetreten
+91144;de;decidim.proposals.admin.proposals.create.invalid;Beim Erfassen dieser Schadensmeldung ist ein Fehler aufgetreten
 91145;de;decidim.proposals.admin.proposals.answer.success;Die Schadensmeldung wurde beantwortet
 91146;de;decidim.proposals.admin.proposals.answer.invalid;Es gab ein Problem bei der Beantwortung dieser Schadensmeldung
 91147;de;decidim.proposals.admin.proposal_notes.title;Interne Notizen
@@ -371,11 +371,11 @@ id;locale;key;value
 91276;de;decidim.events.proposals.voting_enabled.email_intro;Sie können für Schadensmeldungen in %{participatory_space_title} abstimmen! Beteiligen Sie sich auf dieser Seite:
 91277;de;decidim.events.proposals.proposal_update_scope.notification_title;"Der Bereich des Schadens <a href=""%{resource_path}"">%{resource_title}</a> wurde von einem Moderator aktualisiert."
 91278;de;decidim.events.proposals.proposal_update_scope.email_subject;Der Bereich des Schadens %{resource_title} wurde aktualisiert
-91279;de;decidim.events.proposals.proposal_update_scope.email_outro;Sie haben diese Benachrichtigung erhalten, weil Sie der Autor de Schadensmeldungs sind.
+91279;de;decidim.events.proposals.proposal_update_scope.email_outro;Sie haben diese Benachrichtigung erhalten, weil Sie der Autor der Schadensmeldung sind.
 91280;de;decidim.events.proposals.proposal_update_scope.email_intro;Ein Moderator hat den Bereich Ihres Schadens „%{resource_title}“ aktualisiert, sehen Sie es sich das auf dieser Seite an:
 91281;de;decidim.events.proposals.proposal_update_category.notification_title;"Die Schadenskategorie <a href=""%{resource_path}"">%{resource_title}</a> wurde von einem Moderator aktualisiert."
 91282;de;decidim.events.proposals.proposal_update_category.email_subject;Die Schadenskategorie %{resource_title} wurde aktualisiert
-91283;de;decidim.events.proposals.proposal_update_category.email_outro;Sie haben diese Benachrichtigung erhalten, weil Sie der Autor der Schadensmeldungs sind.
+91283;de;decidim.events.proposals.proposal_update_category.email_outro;Sie haben diese Benachrichtigung erhalten, weil Sie der Autor der Schadensmeldung sind.
 91284;de;decidim.events.proposals.proposal_update_category.email_intro;"Ein Moderator hat die Kategorie Ihrer Schadensmeldung ""%{resource_title}"" aktualisiert, sehen Sie es sich an:"
 91285;de;decidim.events.proposals.proposal_rejected.follower.notification_title;"Die Schadensmeldung <a href=""%{resource_path}"">%{resource_title}</a> wurde extern weitergeleitet / ist nicht zuweisbar."
 91286;de;decidim.events.proposals.proposal_rejected.follower.email_subject;Eine Schadensmeldung, dem Sie folgen, wurde extern weitergeleitet / ist nicht zuweisbar
@@ -403,17 +403,17 @@ id;locale;key;value
 91308;de;decidim.events.proposals.proposal_accepted.affected_user.notification_title;"Ihre Meldung <a href=""%{resource_path}"">%{resource_title}</a> wurde beantwortet."
 91309;de;decidim.events.proposals.proposal_accepted.affected_user.email_subject;Ihre Meldung wurde beantwortet
 91310;de;decidim.events.proposals.proposal_accepted.affected_user.email_intro;"Ihre Meldung ""%{resource_title}"" wurde beantwortet. Sie können die Antwort auf dieser Seite lesen:"
-91311;de;decidim.events.proposals.endorsing_enabled.notification_title;"Sie können nun Schadensmeldungenin <a href=""%{participatory_space_url}"">%{participatory_space_title}</a> <a href=""%{resource_path}"">unterstützen</a>"
-91312;de;decidim.events.proposals.endorsing_enabled.email_subject;In %{participatory_space_title} ist es jetzt möglich, Schadensmeldungenzu unterstützen
-91313;de;decidim.events.proposals.endorsing_enabled.email_intro;Sie können Schadensmeldungenin %{participatory_space_title} unterstützen! Beteiligen Sie sich auf dieser Seite:
+91311;de;decidim.events.proposals.endorsing_enabled.notification_title;"Sie können nun Schadensmeldungen in <a href=""%{participatory_space_url}"">%{participatory_space_title}</a> <a href=""%{resource_path}"">unterstützen</a>"
+91312;de;decidim.events.proposals.endorsing_enabled.email_subject;In %{participatory_space_title} ist es jetzt möglich, Schadensmeldungen zu unterstützen
+91313;de;decidim.events.proposals.endorsing_enabled.email_intro;Sie können Schadensmeldungen in %{participatory_space_title} unterstützen! Beteiligen Sie sich auf dieser Seite:
 91314;de;decidim.events.proposals.creation_enabled.notification_title;"Sie können jetzt <a href=""%{resource_path}"">neue Schäden</a> in <a href=""%{participatory_space_url}"">%{participatory_space_title}</a> erfassen"
-91315;de;decidim.events.proposals.creation_enabled.email_subject;In %{participatory_space_title} sind jetzt Schadensmeldungenverfügbar
-91316;de;decidim.events.proposals.creation_enabled.email_intro;Sie können jetzt neue Schadensmeldungenin %{participatory_space_title} erfassen! Beteiligen Sie sich auf dieser Seite:
+91315;de;decidim.events.proposals.creation_enabled.email_subject;In %{participatory_space_title} sind jetzt Schadensmeldungen verfügbar
+91316;de;decidim.events.proposals.creation_enabled.email_intro;Sie können jetzt neue Schadensmeldungen in %{participatory_space_title} erfassen! Beteiligen Sie sich auf dieser Seite:
 91317;de;decidim.events.proposals.admin.proposal_note_created.notification_title;"Jemand hat eine Notiz für die Schadensmeldung <a href=""%{resource_path}"">%{resource_title}</a>erstellt. Sie können sie über das <a href=""%{admin_proposal_info_path}"">Admin-Panel</a> anzeigen"
 91318;de;decidim.events.proposals.admin.proposal_note_created.email_subject;Jemand hat eine Notiz für Schadensmeldung %{resource_title} erstellt.
 91319;de;decidim.events.proposals.admin.proposal_note_created.email_outro;Sie haben diese Benachrichtigung erhalten, weil Sie diese Schadensmeldung bewerten können.
 91320;de;decidim.events.proposals.admin.proposal_note_created.email_intro;"Jemand hat eine Notiz zur Schadensmeldung ""%{resource_title}"" hinterlassen. Schauen Sie sich diese im <a href=""%{admin_proposal_info_url}"">Admin-Panel</a> an"
-91321;de;decidim.events.comments.comment_upvoted.email_outro;Sie haben diese Benachrichtigung erhalten, weil Sie der Autor der Schadensmeldungs sind.
+91321;de;decidim.events.comments.comment_upvoted.email_outro;Sie haben diese Benachrichtigung erhalten, weil Sie der Autor der Schadensmeldung sind.
 91322;de;decidim.events.accountability.proposal_linked.notification_title;"Die Schadensmeldung <a href=""%{proposal_path}"">%{proposal_title}</a> wurde im Ergebnis <a href=""%{resource_path}"">%{resource_title}</a> aufgenommen."
 91323;de;decidim.events.accountability.proposal_linked.email_intro;"Die Schadensmeldung ""%{proposal_title}"" wurde in ein Ergebnis aufgenommen. Sie können das auf dieser Seite sehen:"
 91324;de;decidim.decidim_awesome.map_component.map.show.view_proposal;Schadensmeldung ansehen

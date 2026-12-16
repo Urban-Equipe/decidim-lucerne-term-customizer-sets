@@ -1,27 +1,27 @@
 id;locale;key;value
 86653;de;activemodel.models.decidim/gamification/level_up_event;Du bist um ein Level aufgestiegen
 87220;de;decidim.endorsement_buttons_cell.endorse;Befürworten
-87228;de;decidim.events.amendments.amendment_accepted.affected_user.email_intro;Eine Emendation wurde für %{amendable_title}akzeptiert. Du kannst es auf dieser Seite sehen:
+87228;de;decidim.events.amendments.amendment_accepted.affected_user.email_intro;Eine Emendation wurde für %{amendable_title} akzeptiert. Du kannst sie auf dieser Seite sehen:
 87229;de;decidim.events.amendments.amendment_accepted.affected_user.email_outro;Du hast diese Benachrichtigung erhalten, weil du ein Autor von %{amendable_title} bist.
-87230;de;decidim.events.amendments.amendment_accepted.affected_user.notification_title;"Der <a href=""%{emendation_path}"">Änderungsantrag</a> der durch <a href=""%{emendation_author_path}"">%{emendation_author_nickname}</a> hinzugefügt wurde, wurde für <a href=""%{amendable_path}"">%{amendable_title}</a> akzeptiert."
-87231;de;decidim.events.amendments.amendment_accepted.follower.email_intro;Eine Emendation wurde für %{amendable_title}akzeptiert. Du kannst es auf dieser Seite sehen:
+87230;de;decidim.events.amendments.amendment_accepted.affected_user.notification_title;"Der <a href=""%{emendation_path}"">Änderungsantrag</a>, der durch <a href=""%{emendation_author_path}"">%{emendation_author_nickname}</a> hinzugefügt wurde, wurde für <a href=""%{amendable_path}"">%{amendable_title}</a> akzeptiert."
+87231;de;decidim.events.amendments.amendment_accepted.follower.email_intro;Eine Emendation wurde für %{amendable_title} akzeptiert. Du kannst sie auf dieser Seite sehen:
 87232;de;decidim.events.amendments.amendment_accepted.follower.email_outro;Du hast diese Benachrichtigung erhalten, weil du %{amendable_title} folgst. Wenn du keine Benachrichtigungen mehr erhalten möchtest, kannst du das in deinen Profileinstellungen angeben.
-87233;de;decidim.events.amendments.amendment_accepted.follower.notification_title;"Die <a href=""%{emendation_path}"">Abänderung</a> die durch <a href=""%{emendation_author_path}"">%{emendation_author_nickname}</a> wurde, wurde für <a href=""%{amendable_path}"">%{amendable_title}</a>."
-87234;de;decidim.events.amendments.amendment_created.affected_user.email_intro;Eine neue Ausgabe wurde für %{amendable_title}. Du kannst es auf dieser Seite sehen:
+87233;de;decidim.events.amendments.amendment_accepted.follower.notification_title;"Die <a href=""%{emendation_path}"">Abänderung</a>, die durch <a href=""%{emendation_author_path}"">%{emendation_author_nickname}</a> hinzugefügt wurde, wurde für <a href=""%{amendable_path}"">%{amendable_title}</a> akzeptiert."
+87234;de;decidim.events.amendments.amendment_created.affected_user.email_intro;Eine neue Änderung wurde für %{amendable_title} erstellt. Du kannst sie auf dieser Seite sehen:
 87235;de;decidim.events.amendments.amendment_created.affected_user.email_outro;Du hast diese Benachrichtigung erhalten, weil du ein Autor von %{amendable_title} bist.
 87236;de;decidim.events.amendments.amendment_created.affected_user.notification_title;"Es gibt eine neue Änderung für <a href=""%{amendable_path}"">%{amendable_title}</a>."
-87237;de;decidim.events.amendments.amendment_created.follower.email_intro;Eine neue Ausgabe wurde für %{amendable_title}. Du kannst es auf dieser Seite sehen:
-87239;de;decidim.events.amendments.amendment_created.follower.email_outro;Du hast diese Benachrichtigung erhalten, weil du %{amendable_title} bist. Wenn du keine Benachrichtigungen mehr erhalten möchtest, kannst du das in deinen Profileinstellungen angeben.
+87237;de;decidim.events.amendments.amendment_created.follower.email_intro;Eine neue Änderung wurde für %{amendable_title} erstellt. Du kannst sie auf dieser Seite sehen:
+87239;de;decidim.events.amendments.amendment_created.follower.email_outro;Du hast diese Benachrichtigung erhalten, weil du %{amendable_title} folgst. Wenn du keine Benachrichtigungen mehr erhalten möchtest, kannst du das in deinen Profileinstellungen angeben.
 87240;de;decidim.events.amendments.amendment_created.follower.notification_title;"Es gibt eine neue Änderung für <a href=""%{amendable_path}"">%{amendable_title}</a>."
 87241;de;decidim.events.amendments.amendment_promoted.affected_user.email_intro;Eine für %{amendable_title} abgelehnte Ausgabe wurde zu einer unabhängigen %{amendable_type}. Du kannst es auf dieser Seite sehen:
 87242;de;decidim.events.amendments.amendment_promoted.affected_user.email_outro;Du hast diese Benachrichtigung erhalten, weil du ein Autor von %{amendable_title} bist.
 87244;de;decidim.events.amendments.amendment_promoted.affected_user.notification_title;"Die <a href=""%{emendation_path}"">abgelehnte Änderung</a> für <a href=""%{amendable_path}"">%{amendable_title}</a> wurde neu veröffentlicht %{amendable_type} von <a href=""%{emendation_author_path}"">%{emendation_author_nickname}</a>."
 87245;de;decidim.events.amendments.amendment_promoted.follower.email_intro;Eine für %{amendable_title} abgelehnte Ausgabe wurde zu einer unabhängigen %{amendable_type}. Du kannst es auf dieser Seite sehen:
-87246;de;decidim.events.amendments.amendment_promoted.follower.email_outro;Du hast diese Benachrichtigung erhalten, weil du %{amendable_title} bist. Wenn du keine Benachrichtigungen mehr erhalten möchtest, kannst du das in deinen Profileinstellungen angeben.
+87246;de;decidim.events.amendments.amendment_promoted.follower.email_outro;Du hast diese Benachrichtigung erhalten, weil du %{amendable_title} folgst. Wenn du keine Benachrichtigungen mehr erhalten möchtest, kannst du das in deinen Profileinstellungen angeben.
 87247;de;decidim.events.amendments.amendment_promoted.follower.notification_title;"Die <a href=""%{emendation_path}"">abgelehnte Änderung</a> für <a href=""%{amendable_path}"">%{amendable_title}</a> hat als neue veröffentlicht %{amendable_type} von <a href=""%{emendation_author_path}"">%{emendation_author_nickname}</a>."
-87248;de;decidim.events.amendments.amendment_rejected.affected_user.email_intro;Eine Ausgabe wurde für %{amendable_title}abgelehnt. Du kannst es auf dieser Seite sehen:
+87248;de;decidim.events.amendments.amendment_rejected.affected_user.email_intro;Eine Ausgabe wurde für %{amendable_title} abgelehnt. Du kannst es auf dieser Seite sehen:
 87249;de;decidim.events.amendments.amendment_rejected.affected_user.email_outro;Du hast diese Benachrichtigung erhalten, weil du ein Autor von %{amendable_title} bist.
-87250;de;decidim.events.amendments.amendment_rejected.follower.email_intro;Eine Ausgabe wurde für %{amendable_title}abgelehnt. Du kannst es auf dieser Seite sehen:
+87250;de;decidim.events.amendments.amendment_rejected.follower.email_intro;Eine Ausgabe wurde für %{amendable_title} abgelehnt. Du kannst es auf dieser Seite sehen:
 87251;de;decidim.events.amendments.amendment_rejected.follower.email_outro;Du hast diese Benachrichtigung erhalten, weil du %{amendable_title} folgst. Wenn du keine Benachrichtigungen mehr erhalten möchtest, kannst du das in deinen Profileinstellungen angeben.
 ;de;decidim.events.amendments.emendation_promoted.follower.email_outro;Du hast diese Benachrichtigung erhalten, weil du %{amendable_title} mitverfasst haben.
 87260;de;decidim.events.attachments.attachment_created.email_intro;Ein neues Dokument wurde zu %{resource_title} hinzugefügt. Du kannst es auf dieser Seite sehen:
@@ -39,7 +39,7 @@ Eine neue Debatte ""%{resource_title}"" wurde in %{space_title} erstellt, sieh e
 %{author_name} %{author_nickname}, dem du folgst, hat eine neue Debatte ""%{resource_title}"" erstellt. Überprüfe es und trage bei:"
 87320;de;decidim.events.debates.create_debate_event.user_followers.email_outro;Du hast diese Benachrichtigung erhalten, weil du %{author_nickname} folgst. Wenn du keine Benachrichtigungen mehr erhalten möchtest, kannst du das in deinen Profileinstellungen angeben.
 87321;de;decidim.events.debates.create_debate_event.user_followers.notification_title;"<a href=""%{author_path}"">%{author_name} %{author_nickname}</a> hat eine neue Debatte namens<a href=""%{resource_path}"">%{resource_title}</a>hinzugefügt."
-87322;de;decidim.events.debates.creation_disabled.email_intro;Die Erstellung von Debatten ist in %{participatory_space_title}nicht mehr aktiv. Du kannst weiterhin an offenen Debatten von dieser Seite teilnehmen:
+87322;de;decidim.events.debates.creation_disabled.email_intro;Die Erstellung von Debatten ist in %{participatory_space_title} nicht mehr aktiv. Du kannst weiterhin an offenen Debatten von dieser Seite teilnehmen:
 87323;de;decidim.events.debates.creation_disabled.email_outro;Du hast diese Benachrichtigung erhalten, weil du %{participatory_space_title} folgst. Wenn du keine Benachrichtigungen mehr erhalten möchtest, kannst du das in deinen Profileinstellungen angeben.
 87324;de;decidim.events.debates.creation_disabled.notification_title;"Die Erstellung von Debatten in <a href=""%{participatory_space_url}"">%{participatory_space_title}</a>wurde deaktiviert"
 87325;de;decidim.events.debates.creation_enabled.email_intro;Du kannst jetzt neue Debatten in %{participatory_space_title}! Starte die Teilnahme an dieser Seite:
@@ -50,7 +50,7 @@ Eine neue Debatte ""%{resource_title}"" wurde in %{space_title} erstellt, sieh e
 87330;de;decidim.events.debates.debate_closed.follower.email_intro;"Die Debatte ""%{resource_title}"" wurde beendet. Du kannst die Resultate auf dieser Seite lesen:"
 87331;de;decidim.events.debates.debate_closed.follower.email_outro;"Du hast diese Benachrichtigung erhalten, weil du der Debatte ""%{resource_title}"" folgst. Falls du keine solchen Benachrichtigungen mehr erhalten möchtest, besuche den obigen Link."
 87332;de;decidim.events.email_event.email_intro;"Es wurde ein Update auf ""%{resource_title}"" vorgenommen. Du kannst es auf dieser Seite sehen:"
-87333;de;decidim.events.email_event.email_outro;"Du hast diese Benachrichtigung erhalten, weil du ""%{resource_title}"" folgst. Du kanst sich durch den vorherigen Link davon abmelden."
+87333;de;decidim.events.email_event.email_outro;"Du hast diese Benachrichtigung erhalten, weil du ""%{resource_title}"" folgst. Du kannst dich über den vorherigen Link davon abmelden."
 87334;de;decidim.events.gamification.badge_earned.email_intro;"Gut gemacht! Du hast das <a href=""%{resource_url}"">%{badge_name} Abzeichen</a> (Level %{current_level}) verdient."
 87335;de;decidim.events.gamification.badge_earned.email_outro;Du hast diese Benachrichtigung erhalten, weil du auf unserer Website aktiv warst.
 87306;de;decidim.events.gamification.badge_earned.email_subject;Du hast ein neues Abzeichen erhalten: %{badge_name}!
@@ -71,7 +71,7 @@ Eine neue Debatte ""%{resource_title}"" wurde in %{space_title} erstellt, sieh e
 87350;de;decidim.events.groups.join_request_accepted.email_subject;Du wurdest in die Gruppe %{user_group_name} aufgenommen!
 87351;de;decidim.events.groups.join_request_accepted.notification_title;"Du wurdest in die Gruppe <a href=""%{resource_path}"">%{user_group_name}</a> aufgenommen."
 87352;de;decidim.events.groups.join_request_created.email_intro;"Jemand hat darum gebeten, der Gruppe %{user_group_name} beizutreten. Du kannst es von <a href=""%{resource_url}"">der Gruppenmitglieder Seite</a>akzeptieren oder ablehnen."
-87353;de;decidim.events.groups.join_request_created.email_outro;Du hast diese Benachrichtigung erhalten, weil du die Gruppe %{user_group_name} verwalten kanst.
+87353;de;decidim.events.groups.join_request_created.email_outro;Du hast diese Benachrichtigung erhalten, weil du die Gruppe %{user_group_name} verwalten kannst.
 87354;de;decidim.events.groups.join_request_created.notification_title;"Jemand hat darum gebeten, der Gruppe %{user_group_name} beizutreten. Du kannst es unter <a href=""%{resource_path}"">der Gruppenmitglieder Seite</a>akzeptieren oder ablehnen."
 87355;de;decidim.events.groups.join_request_rejected.email_intro;"Ein Administrator der Gruppe <a href=""%{resource_url}"">%{user_group_name}</a> Deine Anfrage abgelehnt, der Gruppe beizutreten."
 87356;de;decidim.events.groups.join_request_rejected.email_outro;Du hast diese Benachrichtigung erhalten, weil deine Beitrittsanforderung aktualisiert wurde.
@@ -109,8 +109,8 @@ Eine neue Debatte ""%{resource_title}"" wurde in %{space_title} erstellt, sieh e
 87491;de;decidim.events.verifications.verify_with_managed_user.notification_title;"Der Teilnehmer <a href=""%{resource_path}"">%{resource_title}</a> hat versucht, sich mit den Daten des verwalteten Teilnehmers <a href=""%{managed_user_path}"">%{managed_user_name}</a> zu verifizieren."
 ;de;decidim.notification_mailer.event_received.no_translation_available;Leider konnte die automatisierte Übersetzung nicht abgerufen werden, nachdem die E-Mail gesendet wurde. Du kannst die Übersetzung des Originaltextes unter folgendem Link %{link} überprüfen.
 ;de;decidim.notification_mailer.event_received.same_language;Der Inhalt wurde in deiner bevorzugten Sprache (%{language}) veröffentlicht, daher wird in dieser E-Mail keine automatisierte Übersetzung angezeigt.
-;de;decidim.notifications_digest_mailer.outro;Du hast diese Benachrichtigung erhalten, weil du diesen Inhalt oder seine Verfassenden folgen. Du kannst dem Inhalt direkt auf seiner Seite entfolgen.
-;de;decidim.notifications_settings.show.allow_push_notifications;Erhalten du Push-Benachrichtigungen, um Mitteilungen zu erhalten, wenn du nicht auf der Plattform sind. Du kannst diese jederzeit ausschalten.
+;de;decidim.notifications_digest_mailer.outro;Du hast diese Benachrichtigung erhalten, weil du diesem Inhalt oder seinen Verfassenden folgst. Du kannst dem Inhalt direkt auf seiner Seite entfolgen.
+;de;decidim.notifications_settings.show.allow_push_notifications;Erhalte Push-Benachrichtigungen, um Mitteilungen zu erhalten, wenn du nicht auf der Plattform bist. Du kannst diese jederzeit ausschalten.
 87917;de;decidim.notifications_settings.update.success;Deine Benachrichtigungseinstellungen wurden erfolgreich aktualisiert.
 88188;de;decidim.welcome_notification.default_body;<p>Hallo {{name}}. Willkommen bei {{organization}}!</p> Wir freuen uns sehr darüber, dass du dich für einen aktiven Dialog in Luzern einsetzen möchtest. Unsere Community wird ständig wachsen und dir die Möglichkeit geben, in immer mehr Themen deine Meinung einzubringen. Nimm an Umfragen teil, mache Vorschläge, kommentiere, diskutiere mit.
 88189;de;decidim.welcome_notification.default_subject;Danke, dass du {{organization} }beigetreten bist {{organization}}!

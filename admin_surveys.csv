@@ -51,7 +51,7 @@ id;locale;key;value
 180796;de;decidim.forms.file_help.file.message_2;"Verwende bei Bildern vorzugsweise Querformat; der Dienst schneidet das Bild passend zu."
 180798;de;decidim.forms.file_help.image.message_1;Vorzugsweise ein Querformat ohne Text.
 180800;de;decidim.forms.file_validation.allowed_file_extensions;Erlaubte Dateiendungen: %{extensions}
-180802;de;decidim.forms.file_validation.max_file_size;Maximale Dateigrösse: %{megabytes}MB, 3840px
+180802;de;decidim.forms.file_validation.max_file_size;Maximale Dateigrösse: %{megabytes} MB, 3840px
 180804;de;decidim.forms.files.extension_allowlist;Gültige Formate: %{extensions}
 180806;de;decidim.forms.images.processors.resize_and_pad;Dieses Bild wird auf %{dimensions} skaliert und mit Rand aufgefüllt.
 180808;de;decidim.forms.images.processors.resize_to_fit;Dieses Bild wird so skaliert, dass es in %{dimensions} passt.
@@ -73,7 +73,7 @@ id;locale;key;value
 180840;de;decidim.surveys.survey_confirmation_mailer.confirmation.body;Du hast die Umfrage %{questionnaire_title} auf %{participatory_space} erfolgreich beantwortet
 180842;de;decidim.surveys.survey_confirmation_mailer.confirmation.subject;"Umfrage ""%{questionnaire_title}"": Bestätigung deiner Antwort"
 180844;de;decidim.surveys.surveys.answer.spam_detected;Bei der Beantwortung des Fragebogens sind Fehler aufgetreten. Möglicherweise warst du zu schnell. Versuche es vielleicht erneut.
-180846;de;decidim.templates.admin.questionnaire_templates.choose.description;Du erstellst in Kürze einen neuen Fragebogen. Hier kannst du eine vordefinierte Vorlage auswählen und anschließend anpassen.
+180846;de;decidim.templates.admin.questionnaire_templates.choose.description;Du erstellst in Kürze einen neuen Fragebogen. Hier kannst du eine vordefinierte Vorlage auswählen und anschliessend anpassen.
 180848;de;decidim.templates.admin.questionnaire_templates.preview.tos_agreement;Mit deiner Teilnahme stimmst du folgenden Nutzungsbedingungen zu:
 181298;de;decidim.content_blocks.last_surveys.name;Neueste Umfragen
 181300;de;decidim.content_blocks.last_surveys.title;Neueste Umfragen

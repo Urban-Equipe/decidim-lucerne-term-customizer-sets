@@ -132,7 +132,7 @@ id;locale;key;value
 87676;de;decidim.initiatives.create_initiative.promotal_committee.individual_help_text;Diese Impuls-Art erfordert eine Projektgruppe, die aus mindestens %{committee_size} Personen besteht. Du musst folgenden Link mit den anderen Personen teilen, die mit dir gemeinsam das Vorhaben umsetzen möchten.
 87677;de;decidim.initiatives.create_initiative.select_initiative_type.select;Ich möchte einen Impuls setzen
 87678;de;decidim.initiatives.create_initiative.select_initiative_type.select_initiative_type_help;Impulse sind ein Mittel, mit dem Einwohner/innen gleichgesinnte für ihre Ideen und Projekte suchen können. Welchen Impuls möchtest du starten?
-;de;decidim.initiatives.create_initiative.select_initiative_type.verification_required;Bestätigen du dein Konto, um die Initiative zu unterstützen
+;de;decidim.initiatives.create_initiative.select_initiative_type.verification_required;Bestätige dein Konto, um die Initiative zu unterstützen
 87679;de;decidim.initiatives.create_initiative.share_committee_link.invite_to_committee_help;Link, um Leute einzuladen, die Teil der Projektgruppe sein wollen
 87680;de;decidim.initiatives.edit.accept;Impuls akzeptieren
 87681;de;decidim.initiatives.edit.confirm;Bist du dir sicher?
@@ -193,7 +193,7 @@ id;locale;key;value
 87736;de;decidim.initiatives.initiatives.print.signature;Interessent/in
 87737;de;decidim.initiatives.initiatives.result.answer_title;Dieser Impuls wurde durch Plattformadministratoren kommentiert
 87738;de;decidim.initiatives.initiatives.result.initiative_rejected_reason;Dieser Impuls wurde wegen fehlender Unterstützung abgelehnt.
-;de;decidim.initiatives.initiatives.show.before_send_to_technical_validation_announcement;Bevor du deine Initiative zur technischen Validierung senden, müssen du %{count} weitere Mitglieder dem Unterstützungskomittee hinzufügen.<br/><br/>Teilen du diesen Link mit den Personen, die du in deinem Ausschuss sein möchten: %{href}
+;de;decidim.initiatives.initiatives.show.before_send_to_technical_validation_announcement;Bevor du deine Initiative zur technischen Validierung sendest, musst du %{count} weitere Mitglieder dem Unterstützungskomitee hinzufügen.<br/><br/>Teile diesen Link mit den Personen, die in deinem Ausschuss sein sollen: %{href}
 87739;de;decidim.initiatives.initiatives.show.confirm;Dein Impuls wird an ein/n Administrator/in gesendet, um ihn auf Einhaltung der Nutzungsbedingungen zu überprüfen. Sobald der Impuls veröffentlicht ist, kannst du ihn nicht mehr bearbeiten.
 87740;de;decidim.initiatives.initiatives.show.send_to_technical_validation;Impuls zur Validierung einreichen
 ;de;decidim.initiatives.initiatives.show.send_to_technical_validation_announcement;"Wenn alles in Ordnung ist, klicken du auf ""Zur technischen Validierung senden"" um deine Initiative zu überprüfen und zu veröffentlichen"
@@ -204,7 +204,7 @@ id;locale;key;value
 87745;de;decidim.initiatives.initiatives_mailer.initiative_link.check_initiative_details;Sieh dir die Impulsdetails an
 87746;de;decidim.initiatives.initiatives_mailer.more_information;Hier findest du weitere Informationen zum Erstellen eines Impulses.
 87747;de;decidim.initiatives.initiatives_mailer.progress_report_body_for;Der Impuls %{title} hat die %{percentage}% der erforderlichen Unterstützung erreicht.
-87748;de;decidim.initiatives.initiatives_mailer.progress_report_for;Resume über den Impuls: %{title}
+87748;de;decidim.initiatives.initiatives_mailer.progress_report_for;Zusammenfassung zum Impuls: %{title}
 87749;de;decidim.initiatives.initiatives_mailer.promotal_committee_help;Denke daran, dass du mindestens %{member_count} Personen zur Projektgruppe einladen must. Leite den folgenden Link weiter, um Personen einzuladen
 87750;de;decidim.initiatives.initiatives_mailer.status_change_body_for;Der Impuls %{title} hat seinen Status geändert in: %{state}
 87751;de;decidim.initiatives.initiatives_mailer.status_change_for;Der Impuls %{title} hat seinen Status geändert

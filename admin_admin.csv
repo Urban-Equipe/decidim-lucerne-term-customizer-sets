@@ -32,7 +32,7 @@ id;locale;key;value
 86863;de;decidim.admin.exports.notice;Dein Export wird gerade ausgeführt. Du erhältst nach Fertigstellung eine E-Mail.
 86876;de;decidim.admin.filters.scope_id_eq.label;Themenbereich
 ;de;decidim.admin.hidden_resource_mailer.notify_mail.body_1;Ein Administrator hat deine Meldung entfernt, weil sie gemeldet wurde.
-;de;decidim.admin.hidden_resource_mailer.notify_mail.subject;deine Meldung wurde ausgeblendet
+;de;decidim.admin.hidden_resource_mailer.notify_mail.subject;Deine Meldung wurde ausgeblendet
 86877;de;decidim.admin.impersonatable_users.index.needs_authorization_warning;Du benötigst mindestens eine Autorisierung, die für diese Organisation aktiviert ist.
 86878;de;decidim.admin.imports.data_errors.duplicate_headers.detail;Bitte Überprüfe, dass die Datei benötigte Spalten oder Kopfzeilen nur einmal enthält.
 86880;de;decidim.admin.managed_users.promotions.new.explanation;Verwaltete Benutzer/innen können zu Standardbenutzern heraufgestuft werden. Das bedeutet, dass du zu der Anwendung eingeladen wirst und nicht in der Lage bist sie erneut zu repräsentieren. Der eingeladene Benutzer/innen erhält eine E-Mail, um deine Einladung anzunehmen.
@@ -40,7 +40,7 @@ id;locale;key;value
 86881;de;decidim.admin.menu.areas;Gebiete
 86889;de;decidim.admin.menu.authorization_revocation.before_date_info;Das ist nützlich, wenn der Prozess bereits begonnen hat und du die Rechte des vorherigen Prozesses zurückziehen möchtest.
 86890;de;decidim.admin.menu.authorization_revocation.destroy.confirm;Das Entziehen aller Berechtigungen vor einem Datum kann nicht rückgängig gemacht werden. Bist du sicher, dass du fortfahren möchtest?
-86891;de;decidim.admin.menu.authorization_revocation.destroy.confirm_all;Das Entziehen aller Berechtigungen nicht rückgängig gemacht werden. Bist du sicher, dass du fortfahren möchtest?
+86891;de;decidim.admin.menu.authorization_revocation.destroy.confirm_all;Das Entziehen aller Berechtigungen kann nicht rückgängig gemacht werden. Bist du sicher, dass du fortfahren möchtest?
 86892;de;decidim.admin.menu.authorization_revocation.destroy_nok;Beim Entziehen von Berechtigungen ist ein Fehler aufgetreten.
 86893;de;decidim.admin.menu.authorization_revocation.no_data;Keine verifizierten Teilnehmer
 86894;de;decidim.admin.menu.conferences_submenu.moderations;Als störend gemeldete Inhalte
@@ -57,13 +57,13 @@ id;locale;key;value
 86722;de;decidim.admin.organization.form.github;Webseite
 86723;de;decidim.admin.organization.form.social_handlers;Social Media Profile
 86724;de;decidim.admin.organization_appearance.form.colors.colors_warning_html;"Warnung! Das Ändern dieser Farben kann die für Barrierefreiheit notwendigen Kontraste brechen. Du kannst den Kontrast deiner Wahl mit <a href=""%{link}"">WebAIM Contrast Checker</a> oder ähnlichen Tools überprüfen."
-;de;decidim.admin.organization_appearance.form.colors.explanation;Dieses Tool hilft dir, ein Farbschema mit Farbtönen auszuwählen, die gleichmäßig um das Farbrad verteilt sind und die auf der Website der Organisation verwendet werden.
-;de;decidim.admin.organization_appearance.form.cta_button_path_help_html;"Du kannst überschreiben, womit die Call To Action-Schaltfläche auf der Homepage verlinkt ist. Verwenden du hier Teilpfade, nicht die vollständige URL. Buchstaben, Zahlen, Bindestriche und Schrägstriche sind erlaubt; an der ersten Stelle ist ein Buchstabe erforderlich. Die Call To Action-Schaltfläche wird auf der Startseite zwischen Begrüßungstext und Beschreibung angezeigt. Beispiel: %{url}"
+;de;decidim.admin.organization_appearance.form.colors.explanation;Dieses Tool hilft dir, ein Farbschema mit Farbtönen auszuwählen, die gleichmässig um das Farbrad verteilt sind und die auf der Website der Organisation verwendet werden.
+;de;decidim.admin.organization_appearance.form.cta_button_path_help_html;"Du kannst überschreiben, womit die Call-to-Action-Schaltfläche auf der Homepage verlinkt ist. Verwende hier Teilpfade, nicht die vollständige URL. Buchstaben, Zahlen, Bindestriche und Schrägstriche sind erlaubt; an der ersten Stelle ist ein Buchstabe erforderlich. Die Call-to-Action-Schaltfläche wird auf der Startseite zwischen Begrüssungstext und Beschreibung angezeigt. Beispiel: %{url}"
 86725;de;decidim.admin.organization_appearance.form.cta_button_text_help;Du kannst den Text der Call To Action-Schaltfläche auf der Startseite für jede verfügbare Sprache in deiner Organisation überschreiben. Wenn nicht festgelegt, wird der Standardwert verwendet. Die Call To Action-Schaltfläche wird auf der Startseite zwischen Begrüssungstext und Beschreibung angezeigt.
 86726;de;decidim.admin.organization_appearance.form.omnipresent_banner_appearance_title;Bearbeite das allgegenwärtige Banner
 ;de;decidim.admin.participatory_space_private_users_csv_imports.new.csv_upload.title;Lade deine CSV-Datei hoch
-;de;decidim.admin.participatory_space_private_users_csv_imports.new.destroy.confirm;Sind du sicher, dass du alle private Teilnehmende entfernen möchten? Diese Aktion kann nicht rückgängig gemacht werden. Du wirst sie nicht wiederherstellen können.
-;de;decidim.admin.participatory_space_private_users_csv_imports.new.destroy.empty;Du hast keine private Teilnehmende.
+;de;decidim.admin.participatory_space_private_users_csv_imports.new.destroy.confirm;Bist du sicher, dass du alle privaten Teilnehmenden entfernen möchtest? Diese Aktion kann nicht rückgängig gemacht werden. Du wirst sie nicht wiederherstellen können.
+;de;decidim.admin.participatory_space_private_users_csv_imports.new.destroy.empty;Du hast keine privaten Teilnehmenden.
 ;de;decidim.admin.participatory_space_private_users_csv_imports.new.destroy.explanation;Du hast %{count} private Teilnehmende.
 86941;de;decidim.admin.participatory_space_private_users_csv_imports.new.explanation;"Lade deine CSV-Datei hoch. Diese muss zwei Spalten haben ohne Kopfzeile, mit E-Mail in der ersten Spalte der Datei und Namen in der letzten Spalte der Datei (E-Mail, Name) in Bezug auf die Nutzenden, die du dem Beteiligungsbereich hinzufügen möchtest. Vermeide ungültige Zeichen wie `<>?%&^*#@()[]=+:;""{}\|` im Namen der Nutzenden."
 86944;de;decidim.admin.resources.index.headers.scope;Thema
@@ -111,4 +111,4 @@ id;locale;key;value
 86764;de;decidim.admin_log.scope.delete_with_parent;%{user_name} löschte das %{resource_name} Thema innerhalb des %{parent_scope} Themenbereichs
 86765;de;decidim.admin_log.scope.update;%{user_name} hat den %{resource_name} Thema aktualisiert
 86766;de;decidim.admin_log.scope.update_with_parent;%{user_name} hat das %{resource_name} Thema innerhalb des %{parent_scope} Themenbereichs aktualisiert
-;de;decidim.admin_terms_of_service.default_body;<h2>ADMIN-NUTZUNGSBEDINGUNGEN</h2><p>Wahrscheinlich wurden du bereits vom deinem lokalen Systemadmin unterrichtet. Meist lassen sich drei Punkte hervorheben:</p><ol><li>Respektieren du die Privatsphäre anderer.</li><li>Denken du nach, bevor Du klickst.</li><li>Große Macht erfordert große Verantwortung.</li></ol>
+;de;decidim.admin_terms_of_service.default_body;<h2>ADMIN-NUTZUNGSBEDINGUNGEN</h2><p>Wahrscheinlich wurdest du bereits von deinem lokalen Systemadmin unterrichtet. Meist lassen sich drei Punkte hervorheben:</p><ol><li>Respektiere die Privatsphäre anderer.</li><li>Denke nach, bevor du klickst.</li><li>Grosse Macht erfordert grosse Verantwortung.</li></ol>

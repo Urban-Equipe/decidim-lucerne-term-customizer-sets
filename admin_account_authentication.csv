@@ -7,15 +7,15 @@ id;locale;key;value
 ;de;activemodel.attributes.user.email;Deine E-Mail
 76542;de;activemodel.attributes.user.name;Mein Name (wird in Beiträgen öffentlich angezeigt)
 76541;de;activemodel.attributes.user.nickname;Kürzel
-;de;activemodel.attributes.user.password_confirmation;Bestätigen du dein Passwort
+;de;activemodel.attributes.user.password_confirmation;Bestätige dein Passwort
 ;de;activemodel.errors.models.organization.attributes.password.secret_key;Du musst die SECRET_KEY_BASE Umgebungsvariable definieren, um dieses Feld speichern zu können
-;de;decidim.account.delete.alert;Diese Aktion kann nicht rückgängig gemacht werden. Wenn du dein Konto löschen, können du sich nicht mehr anmelden. Mit der Löschung ihres Kontos werden deine Beiträge anonymisiert. Du kannst später wieder ein neues Konto erstellen, aber diese Beiträge werden nicht mehr mit dem neuen Konto verknüpft sein.
-;de;decidim.account.delete.confirm.question;Sind du sicher, dass du dein Konto löschen möchten?
+;de;decidim.account.delete.alert;Diese Aktion kann nicht rückgängig gemacht werden. Wenn du dein Konto löschst, kannst du dich nicht mehr anmelden. Mit der Löschung deines Kontos werden deine Beiträge anonymisiert. Du kannst später wieder ein neues Konto erstellen, aber diese Beiträge werden nicht mehr mit dem neuen Konto verknüpft sein.
+;de;decidim.account.delete.confirm.question;Bist du sicher, dass du dein Konto löschen möchtest?
 ;de;decidim.account.delete.explanation;Bitte geben du den Grund an, warum du dein Konto löschen möchten (optional).
 ;de;decidim.account.delete.leaving_authorizations_behind;Einige Daten, die an deine Autorisierung gebunden sind, werden aus Sicherheitsgründen gespeichert. Wenn du ein anderes Konto erstellen und erneut autorisieren, werden diese Daten auf dein neues Konto wiederhergestellt.
 86660;de;decidim.account.destroy.error;Beim Löschen deines Kontos ist ein Fehler aufgetreten.
 86659;de;decidim.account.destroy.success;Dein Konto wurde erfolgreich gelöscht.
-;de;decidim.account.download_your_data_export.notice;deine Daten werden gerade bereitgestellt. Du erhältst nach Fertigstellung eine E-Mail.
+;de;decidim.account.download_your_data_export.notice;Deine Daten werden gerade bereitgestellt. Du erhältst nach Fertigstellung eine E-Mail.
 ;de;decidim.account.email_change.body1;Wir haben eine E-Mail an %{unconfirmed_email} gesendet, um deine neue E-Mail-Adresse zu verifizieren.
 86661;de;decidim.account.show.available_locales_helper;Wähle die Sprache aus, die du verwenden möchtest, um in Decidim zu surfen und Benachrichtigungen zu erhalten
 86662;de;decidim.account.update.error;Beim Aktualisieren deines Kontos ist ein Fehler aufgetreten.
@@ -33,19 +33,19 @@ id;locale;key;value
 86790;de;decidim.authorization_handlers.id_documents.explanation;Lade deine Identitätsdokumente hoch, damit wir deine Identität überprüfen können
 86791;de;decidim.authorization_handlers.postal_letter.explanation;Wir senden dir einen Brief mit einem Code, den du eingeben must, damit wir deine Adresse bestätigen können
 86794;de;decidim.authorization_handlers.sms.explanation;Wir schicken dir einen Code auf dein Handy. Deine Nummer wird dabei nirgends gespeichert!
-86795;de;decidim.authorization_modals.content.expired.explanation;"Deine Autorisierung ist abgelaufen. Um diese Aktion auszuführen, must du mit ""%{authorization}"" erneut autorisiert werden."
+86795;de;decidim.authorization_modals.content.expired.explanation;"Deine Autorisierung ist abgelaufen. Um diese Aktion auszuführen, musst du mit ""%{authorization}"" erneut autorisiert werden."
 86796;de;decidim.authorization_modals.content.incomplete.cancel;Abbrechen
-86797;de;decidim.authorization_modals.content.incomplete.explanation;"Obwohl du derzeit mit ""%{authorization}"" autorisiert bist, must du erneut autorisieren, da uns folgende Daten fehlen:"
-86977;de;decidim.authorization_modals.content.missing.explanation;"Um diese Aktion durchzuführen, must du mit ""%{authorization}"" autorisiert sein."
+86797;de;decidim.authorization_modals.content.incomplete.explanation;"Obwohl du derzeit mit ""%{authorization}"" autorisiert bist, musst du erneut autorisieren, da uns folgende Daten fehlen:"
+86977;de;decidim.authorization_modals.content.missing.explanation;"Um diese Aktion durchzuführen, musst du mit ""%{authorization}"" autorisiert sein."
 86978;de;decidim.authorization_modals.content.missing.title;U
 ;de;decidim.authorization_modals.content.ok.title;Du wurdest autorisiert, während du auf dieser Seite warst. Bitte lade die Seite neu, um deine Aktion ausführen zu können.
-87002;de;decidim.authorization_modals.content.pending.explanation;"Um diese Aktion auszuführen, must du mit ""%{authorization}"" autorisiert sein, aber deine Autorisierung ist noch in Bearbeitung"
+87002;de;decidim.authorization_modals.content.pending.explanation;"Um diese Aktion auszuführen, musst du mit ""%{authorization}"" autorisiert sein, aber deine Autorisierung ist noch in Bearbeitung"
 87003;de;decidim.authorization_modals.content.pending.resume;"Überprüfe deinen Autorisierungsfortschritt ""%{authorization}"""
 87004;de;decidim.authorization_modals.content.unauthorized.explanation;Leider kannst du diese Aktion nicht ausführen, da einige deiner Autorisierungsdaten nicht übereinstimmen.
 87005;de;decidim.authorization_modals.content.unauthorized.ok;Ok
 87006;de;decidim.authorization_modals.content.unconfirmed.confirmation_instructions;Erneute Anweisungen zum Entsperren senden:
 87007;de;decidim.authorization_modals.content.unconfirmed.explanation_html;Um diese Aktion auszuführen, musst du autorisiert sein, dazu musst du deine E-Mail bestätigen <strong>%{email}</strong>.
-;de;decidim.devise.omniauth_registrations.new.nickname_help;dein Pseudonym in %{organization}. Kann nur Buchstaben, Zahlen, '-' und '_' enthalten.
+;de;decidim.devise.omniauth_registrations.new.nickname_help;Dein Pseudonym in %{organization}. Kann nur Buchstaben, Zahlen, '-' und '_' enthalten.
 87207;de;decidim.devise.omniauth_registrations.new.sign_up;Bitte vervollständige dein Profil
 87208;de;decidim.devise.omniauth_registrations.new.subtitle;Bitte fülle das folgende Formular aus, um die Anmeldung abzuschliessen
 87209;de;decidim.devise.omniauth_registrations.new.username_help;Öffentlich sichtbarer Name, der in deinen Beiträgen angezeigt wird. Wenn du lieber anonym bleibst, kannst du auch einen Namen erfinden.
@@ -61,8 +61,8 @@ id;locale;key;value
 86477;de;decidim.devise.shared.newsletter_modal.notice;"<p>Grüezi!</p>
  <p>Bist du sicher, dass du keine Newsletter erhalten möchtest? Wenn du das Kästchen nicht ankreuzt, könntest du wichtige Informationen über Mitwirkungsmöglichkeiten auf der Plattform verpassen. Du kannst die Einstellungen für den Newsletter jederzeit ändern.</p>"
 86479;de;decidim.devise.shared.newsletter_modal.title;Erhalt von Newslettern
-;de;decidim.devise.shared.password_fields.hidden_password;dein Passwort ist versteckt
-;de;decidim.devise.shared.password_fields.shown_password;dein Passwort wird angezeigt
+;de;decidim.devise.shared.password_fields.hidden_password;Dein Passwort ist versteckt
+;de;decidim.devise.shared.password_fields.shown_password;Dein Passwort wird angezeigt
 87217;de;decidim.doorkeeper.authorizations.new.connect_your_account_html;Verbinde dein Konto, indem du dich bei <strong>%{organization}</strong> anmeldest
 87218;de;decidim.doorkeeper.authorizations.new.publish_content;Inhalte für dich veröffentlichen
 87133;de;decidim.doorkeeper.authorizations.new.see_email;Deine E-Mail anzeigen
@@ -86,16 +86,16 @@ id;locale;key;value
 88130;de;decidim.verifications.authorizations.new.authorize_with;Bestätige mit %{authorizer}
 88131;de;decidim.verifications.authorizations.renew_modal.cancel;Abbrechen
 88132;de;decidim.verifications.authorizations.renew_modal.info_renew;Fahre mit der Erneuerung fort, wenn du die Daten aktualisieren möchtest
-88133;de;decidim.verifications.authorizations.skip_verification;Du kannst dies für jetzt und %{link}überspringen
+88133;de;decidim.verifications.authorizations.skip_verification;Du kannst dies für jetzt und %{link} überspringen
 88134;de;decidim.verifications.csv_census.admin.census.create.error;Beim Import der Volkszählung ist ein Fehler aufgetreten.
 88135;de;decidim.verifications.csv_census.admin.census.create.success;Erfolgreich importiert %{count} Artikel (%{errors} Fehler)
 88136;de;decidim.verifications.csv_census.admin.census.destroy_all.success;Alle Volkszählungsdaten wurden gelöscht
-88137;de;decidim.verifications.csv_census.admin.destroy.confirm;Alles löschen Die Zählung kann nicht rückgängig gemacht werden. Bist du sicher, dass du fortfahren möchtest?
+88137;de;decidim.verifications.csv_census.admin.destroy.confirm;Alles löschen. Die Zählung kann nicht rückgängig gemacht werden. Bist du sicher, dass du fortfahren möchtest?
 88138;de;decidim.verifications.csv_census.admin.destroy.title;Lösche alle Volkszählungsdaten
 88139;de;decidim.verifications.csv_census.admin.index.data;Insgesamt wurden %{count} Datensätze geladen. Das letzte Upload-Datum war am %{due_date}
 88140;de;decidim.verifications.csv_census.admin.index.empty;Es gibt keine Zensusdaten. Verwende das folgende Formular, um es mit einer CSV-Datei zu importieren.
 88141;de;decidim.verifications.csv_census.admin.index.title;Aktuelle Volkszählungsdaten
-88142;de;decidim.verifications.csv_census.admin.instructions.body;Dazu must du die Systemverwaltung eingeben und der Organisation die csv_census-Berechtigungen hinzufügen
+88142;de;decidim.verifications.csv_census.admin.instructions.body;Dazu musst du die Systemverwaltung eingeben und der Organisation die csv_census-Berechtigungen hinzufügen
 88143;de;decidim.verifications.csv_census.admin.instructions.title;Du musst die csv-Zählung für diese Organisation aktivieren
 88144;de;decidim.verifications.csv_census.admin.new.info;Muss eine Datei im CSV-Format sein, mit nur einer Spalte der E-Mail-Adresse:
 88145;de;decidim.verifications.csv_census.admin.new.title;Lade eine neue Volkszählung hoch
@@ -129,7 +129,7 @@ id;locale;key;value
 88171;de;decidim.verifications.postal_letter.authorizations.create.error;Es gab ein Problem mit deiner Anfrage
 88172;de;decidim.verifications.postal_letter.authorizations.create.success;Vielen Dank! Wir senden einen Bestätigungscode an deine Adresse
 88173;de;decidim.verifications.postal_letter.authorizations.edit.title;Gib den Bestätigungscode ein, den du erhalten hast
-88174;de;decidim.verifications.postal_letter.authorizations.edit.waiting_for_letter;Wir senden Ihnen bald einen Brief mit deinem Bestätigungscode an deine Adresse
+88174;de;decidim.verifications.postal_letter.authorizations.edit.waiting_for_letter;Wir senden dir bald einen Brief mit deinem Bestätigungscode an deine Adresse
 88175;de;decidim.verifications.postal_letter.authorizations.new.title;Fordere deinen Bestätigungscode an
 88176;de;decidim.verifications.postal_letter.authorizations.update.error;Dein Bestätigungscode stimmt nicht mit unserem überein. Bitte überprüfe den Brief, den wir dir geschickt haben
 88177;de;decidim.verifications.postal_letter.authorizations.update.success;Herzliche Glückwünsche. Du wurdest erfolgreich verifiziert
@@ -160,10 +160,10 @@ id;locale;key;value
 88205;de;devise.invitations.updated_not_active;Dein Passwort wurde erfolgreich vergeben.
 88206;de;devise.mailer.confirmation_instructions.action;Bestätige mein Konto
 88207;de;devise.mailer.confirmation_instructions.instruction;Du kannst deine Konto-E-Mail über den folgenden Link bestätigen:
-88208;de;devise.mailer.confirmation_instructions.subject;Open Community Luzern: E-Mail bestätigen
+88208;de;devise.mailer.confirmation_instructions.subject;Dialog Luzern: E-Mail bestätigen
 88209;de;devise.mailer.email_changed.message;Wir setzen uns mit dir in Verbindung, um dich darüber zu informieren, dass deine E-Mail-Adresse auf %{email} geändert wird.
 88210;de;devise.mailer.invitation_instructions.accept;Die Einladung annehmen
-88211;de;devise.mailer.invitation_instructions.accept_until;Diese Einladung wird in %{due_date}fällig.
+88211;de;devise.mailer.invitation_instructions.accept_until;Diese Einladung wird in %{due_date} fällig.
 88213;de;devise.mailer.invitation_instructions.ignore;"Wenn du die Einladung nicht annehmen möchtest, ignoriere diese E-Mail.<br />
 Dein Konto wird erst erstellt, Wenn du auf den obigen Link zugreifst und deinen Benutzernamen und dein Passwort festlegst."
 88214;de;devise.mailer.invitation_instructions.invited_you_as_admin;%{invited_by} hat dich als Admin von %{application} eingeladen. Du kannst es über den folgenden Link akzeptieren.
@@ -192,8 +192,8 @@ Dein Konto wird erst erstellt, Wenn du auf den obigen Link zugreifst und deinen 
 88233;de;devise.passwords.no_token;Du kannst nicht auf diese Seite zugreifen, ohne von einer E-Mail zum Zurücksetzen des Kennworts zu stammen. Wenn du eine E-Mail zum Zurücksetzen des Passworts erhalten hast, vergewissere dich bitte, dass du die vollständige URL verwendet hast.
 ;de;devise.passwords.send_instructions;Du erhältst eine E-Mail mit Anweisungen zum Zurücksetzen deines Passworts in wenigen Minuten.
 88234;de;devise.passwords.send_paranoid_instructions;Wenn deine E-Mail-Adresse in unserer Datenbank vorhanden ist, erhältst du innerhalb weniger Minuten einen Link zur Passwortwiederherstellung unter deiner E-Mail-Adresse.
-;de;devise.passwords.updated;dein Passwort wurde erfolgreich geändert. Du bist jetzt angemeldet.
-;de;devise.passwords.updated_not_active;dein Passwort wurde erfolgreich geändert.
+;de;devise.passwords.updated;Dein Passwort wurde erfolgreich geändert. Du bist jetzt angemeldet.
+;de;devise.passwords.updated_not_active;Dein Passwort wurde erfolgreich geändert.
 88235;de;devise.registrations.destroyed;Tschüss! Dein Konto wurde erfolgreich gelöscht. Wir hoffen, dich bald wieder zu sehen.
 88236;de;devise.registrations.signed_up;Herzlich willkommen! Du hast dich erfolgreich angemeldet.
 88237;de;devise.registrations.signed_up_but_inactive;Du hast dich erfolgreich angemeldet. Wir konnten dich jedoch nicht anmelden, weil dein Konto noch nicht aktiviert ist.
@@ -209,4 +209,4 @@ Dein Konto wird erst erstellt, Wenn du auf den obigen Link zugreifst und deinen 
 88120;de;devise.unlocks.unlocked;Dein Konto wurde erfolgreich entsperrt. Bitte einloggen, um fortzufahren.
 88268;de;password_validator.email_included_in_password;Ist deiner E-Mail zu ähnlich
 88269;de;password_validator.name_included_in_password;Ist deinem Namen zu ähnlich
-;de;password_validator.nickname_included_in_password;ist deinem Nicknamen zu ähnlich
+;de;password_validator.nickname_included_in_password;Ist deinem Nicknamen zu ähnlich

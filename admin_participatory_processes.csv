@@ -75,7 +75,7 @@ Du kannst die benötigten Handlungsaufforderungen migrieren. Die Felder <i>Aufru
 87422;de;decidim.events.participatory_process.role_assigned.email_outro;Du hast diese Benachrichtigung erhalten, weil du ein %{role} des Projektes „%{resource_title}“ bist.
 87299;de;decidim.events.participatory_process.role_assigned.email_subject;Du wurdest als %{role} für „%{resource_title}“ ausgewählt.
 87423;de;decidim.events.participatory_process.role_assigned.notification_title;"Du wurdest als %{role} für das Projekt <a href=""%{resource_url}"">%{resource_title}</a> ausgewählt."
-87424;de;decidim.events.participatory_process.step_activated.email_intro;Der %{resource_title} Schritt ist jetzt für %{participatory_space_title}. Du kannst es auf dieser Seite sehen:
+87424;de;decidim.events.participatory_process.step_activated.email_intro;Der Schritt %{resource_title} ist jetzt für %{participatory_space_title} aktiv. Du kannst ihn auf dieser Seite sehen:
 87425;de;decidim.events.participatory_process.step_activated.email_outro;Du hast diese Benachrichtigung erhalten, weil du %{participatory_space_title} folgst. Wenn du keine Benachrichtigungen mehr erhalten möchtest, kannst du das in deinen Profileinstellungen angeben.
 87426;de;decidim.events.participatory_process.step_changed.email_intro;Die Daten für die Projekt-Phase %{resource_title} bei %{participatory_space_title} wurden aktualisiert. Du kannst es auf dieser Seite sehen:
 87427;de;decidim.events.participatory_process.step_changed.email_outro;Du hast diese Benachrichtigung erhalten, weil du %{participatory_space_title} folgst. Wenn du keine Benachrichtigungen mehr erhalten möchtest, kannst du das in deinen Profileinstellungen angeben.

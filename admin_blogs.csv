@@ -12,4 +12,4 @@ id;locale;key;value
 87262;de;decidim.events.blogs.post_created.email_intro;"Der Blog-Post ""%{resource_title}"" wurde in ""%{participatory_space_title}"" veröffentlicht. Du erhälst diese Benachrichtigung, da du dem Projekt folgst."
 87263;de;decidim.events.blogs.post_created.email_outro;"Du hast diese Benachrichtigung erhalten, weil du ""%{participatory_space_title}"" folgst. Wenn du keine Benachrichtigungen mehr erhalten möchtest, kannst du das in deinen Profileinstellungen angeben."
 87264;de;decidim.events.blogs.post_created.email_subject;Neuer Blog-Post in %{participatory_space_title}
-87265;de;decidim.events.blogs.post_created.notification_title;"Der Beitrag <a href=""%{resource_path}"">%{resource_title}</a> wurde in %{participatory_space_title}veröffentlicht"
+87265;de;decidim.events.blogs.post_created.notification_title;"Der Beitrag <a href=""%{resource_path}"">%{resource_title}</a> wurde in %{participatory_space_title} veröffentlicht"

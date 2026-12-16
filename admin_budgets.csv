@@ -7,11 +7,11 @@ id;locale;key;value
 87027;de;decidim.budgets.budgets_list.if_change_opinion;Wenn du deine Meinung geändert hast, kannst du
 87028;de;decidim.budgets.budgets_list.voted_on;Du hast über %{links} abgestimmt
 87029;de;decidim.budgets.limit_announcement.cant_vote;"Du kannst nicht über dieses Budget abstimmen. <a href=""%{landing_path}"">Versuche es mit einem anderen Budget</a>."
-87030;de;decidim.budgets.limit_announcement.limit_reached;"Du hast aktive Stimmen in %{links}. Um über dieses Budget abstimmen zu können, must du <a href=""%{landing_path}"">deine Stimme löschen und neu </a> beginnen."
+87030;de;decidim.budgets.limit_announcement.limit_reached;"Du hast aktive Stimmen in %{links}. Um über dieses Budget abstimmen zu können, musst du <a href=""%{landing_path}"">deine Stimme löschen und neu </a> beginnen."
 87031;de;decidim.budgets.order_summary_mailer.order_summary.subject;Du hast im Beteiligungsbereich %{space_name} abgestimmt
-87032;de;decidim.budgets.order_summary_mailer.order_summary.voted_on_space;Du hast für das %{budget_name} Budget for the %{space_name} abgestimmt.
-87033;de;decidim.budgets.order_summary_mailer.order_summary.voted_on_space_with_scope;Du hast für das %{budget_name} Budget for the %{space_name} innerhalb %{scope_name} (%{scope_type}) abgestimmt.
-;de;decidim.budgets.projects.budget_confirm.are_you_sure;Wenn du deine Meinung ändern, können du deine Stimme nachträglich ändern.
+87032;de;decidim.budgets.order_summary_mailer.order_summary.voted_on_space;Du hast für das Budget %{budget_name} im Beteiligungsbereich %{space_name} abgestimmt.
+87033;de;decidim.budgets.order_summary_mailer.order_summary.voted_on_space_with_scope;Du hast für das Budget %{budget_name} im Beteiligungsbereich %{space_name} innerhalb %{scope_name} (%{scope_type}) abgestimmt.
+;de;decidim.budgets.projects.budget_confirm.are_you_sure;Wenn du deine Meinung änderst, kannst du deine Stimme nachträglich ändern.
 87034;de;decidim.budgets.projects.budget_confirm.cancel;Abbrechen
 87035;de;decidim.budgets.projects.budget_confirm.description;Dies sind die Projekte, die du dafür ausgewählt hast, Teil des Budgets zu sein.
 87036;de;decidim.budgets.projects.budget_excess.budget_excess.description;Dieses Projekt überschreitet das maximale Budget und kann nicht hinzugefügt werden. Wenn du möchtest kannst du ein bereits gewähltes Projekt wieder entfernen, oder gemäss deiner Präferenzen abstimmen.
@@ -30,10 +30,10 @@ id;locale;key;value
 87046;de;decidim.budgets.projects.project_budget_button.add_descriptive;Projekt %{resource_name} deiner Stimme hinzufügen
 ;de;decidim.budgets.projects.project_budget_button.added_descriptive;Project %{resource_name} zu deiner Abstimmung hinzugefügt.
 ;de;decidim.budgets.vote_reminder_mailer.vote_reminder.email_intro;Du hast deine begonnene Abstimmung zur Verteilung des partizipativen Budgets noch nicht abgeschlossen.
-;de;decidim.budgets.vote_reminder_mailer.vote_reminder.email_outro;"Denken du daran, die Abstimmung vollständig abzuschließen. Wählen du dazu den gewünschten Vorschlag oder die gewünschten Vorschläge aus, denen du deine Stimme geben möchten. Bestätigen du anschliessend deine Auswahl, indem du auf ""Abstimmen"" klicken."
+;de;decidim.budgets.vote_reminder_mailer.vote_reminder.email_outro;"Denk daran, die Abstimmung vollständig abzuschliessen. Wähle dazu den gewünschten Vorschlag oder die gewünschten Vorschläge aus, denen du deine Stimme geben möchtest. Bestätige anschliessend deine Auswahl, indem du auf ""Abstimmen"" klickst."
 ;de;decidim.budgets.vote_reminder_mailer.vote_reminder.email_subject;Du hast deine Abstimmung bei der Verteilung des partizipativen Budgets noch nicht abgeschlossen
 87919;de;decidim.orders.checkout.error;Während der Bearbeitung deiner Abstimmung ist ein Fehler aufgetreten
 ;de;decidim.orders.checkout.success_html;"<p>deine Stimme wurde erfolgreich angenommen.</p> <p class=""text-sm font-normal"">Du kannst die <a class=""text-secondary underline"" href=""%{rest_of_budgets_link}"">restlichen Budgets</a> erkunden.</p>"
-;de;decidim.orders.checkout.success_no_left_budgets_html;deine Stimme wurde erfolgreich abgegeben.
+;de;decidim.orders.checkout.success_no_left_budgets_html;Deine Stimme wurde erfolgreich abgegeben.
 ;de;decidim.orders.destroy.error;Beim Löschen deiner Stimme ist ein Problem aufgetreten.
 87920;de;decidim.orders.destroy.success;Deine Abstimmung wurde erfolgreich abgebrochen
